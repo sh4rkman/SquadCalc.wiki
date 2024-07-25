@@ -12,7 +12,7 @@ Thank you for your interest in contributing to SquadCalc! You can help by adding
 ### 2. **Create Locale Files:**
 
 * Navigate to the `/public/locales/` directory in your forked repository.
-* Create a new folder for your language using the appropriate [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, for Spanish, create a folder named es.
+* Create a new folder for your language using the appropriate [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, for Spanish, create a folder named `es`.
 * Add the new language to the `App.supportedLanguages` object in `/src/js/conf.js`
 * Inside your new language folder, create a copy of the `/public/locales/en/*.json` files
 * Translate the text to your language.
