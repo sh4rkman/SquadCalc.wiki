@@ -1,6 +1,7 @@
 ## Welcome to the SquadCalc wiki!
 
 ### Documentation 📖
+* [How SquadCalc Find the Heights of Weapon and Target](https://github.com/sh4rkman/SquadCalc/wiki/FindingHeight)
 * [How mortars work](https://github.com/sh4rkman/SquadCalc/wiki/How-Squad-Mortars-Work) (WIP)
 
 ### Contribute 👋🏼

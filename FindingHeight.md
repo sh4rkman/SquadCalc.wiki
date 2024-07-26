@@ -1,0 +1,45 @@
+# How SquadCalc Find the Heights of Weapon and Target
+
+## How It Works
+
+SquadCalc uses Squad SDK's heightmap to figure out the height of the weapon and target positions on a map. The SquadCalc heightmap is a special version colored with a blue-to-red gradient, where the colors show different heights. 
+
+See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract an color heightmaps.
+
+<img src="image-4.png" alt="alt text" width="33%">
+<img src="image.png" alt="alt text" width="33%">
+
+## Steps to Determine Height
+
+1. Load the Heightmap: 
+
+We start by loading the heightmap image into a hidden html canvas. This image uses colors to represent heights – blue for lower areas and red for higher areas.
+
+2. Read Pixel Values: 
+
+We pick the pixel at the weapon and target positions on the heightmap and read the RGB (Red, Green, Blue) values of those pixels.
+
+3. Calculate Height:
+
+The height at each point is determined from the RGB values:
+Red Channel: Indicates height. Higher red values mean greater heights.
+Blue Channel: Indicates depth. Higher blue values mean lower areas.
+
+Moreover, each map has a z-scaling value set in squad's SDK, from there we can deduce the height of each pixel of the heightmap : 
+
+```javascript
+
+/**
+* Calculate heights for a given LatLng Point
+*/
+getHeight(Position){
+    return (255 + color[0] - color[2]) * mapScaling;
+}
+
+
+PositionA = RGB(200, 0, 55);
+PositionB = RGB(70, 0, 2);
+getHeight(PositionA); // = 36m
+getHeight(PositionB); // = 11m
+HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
+```
