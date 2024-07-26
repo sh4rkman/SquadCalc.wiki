@@ -36,7 +36,7 @@ For every weapon and target firing solution, there is two possibilities :
 
 
 ![image](https://github.com/user-attachments/assets/74aa7636-eda9-4350-9fe0-f3b6d8f00c33)  
-_same velocity, two firing solution for the same targets._
+_for the same initial velocity, we have two firing solutions for the same target._
 
 
 The wikipedia article isn't clear about it but the formula it gives only results in high angle, when in fact there is two formulas : 
