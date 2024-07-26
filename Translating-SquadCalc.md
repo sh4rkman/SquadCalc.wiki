@@ -22,7 +22,7 @@ Thank you for your interest in contributing to SquadCalc! You can help by adding
 
 * Add the new language to the `App.supportedLanguages` object in `/src/js/conf.js`
 
-![image](https://github.com/user-attachments/assets/35dc4e56-ba55-4f33-946c-184fadef1eda)
+![image](https://github.com/user-attachments/assets/423ac828-29f0-42a8-b9e3-26cff5ab4620)
 
 * Inside your new language folder, create a copy of the `/public/locales/en/*.json` files
 * Translate the text to your language.
