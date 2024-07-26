@@ -86,7 +86,7 @@ Instead, we will change the image curves so that instead of going from black to 
 
 ![image](https://user-images.githubusercontent.com/9431420/90961665-dbb70780-e4aa-11ea-9610-f34641bd8cf4.png)
 
-### set curves (1)
+### set curves
 
 ![image](https://user-images.githubusercontent.com/9431420/90961794-9e9f4500-e4ab-11ea-9f0e-b3b3ed574726.png)
 
