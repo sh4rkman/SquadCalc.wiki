@@ -2,7 +2,7 @@
 
 ### Documentation 📖  
 * [Deducing Distance & Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing)
-* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
+* [Deducing Altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
 * [Deducing Elevation](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation)
 
 ### Contribute 👋🏼
