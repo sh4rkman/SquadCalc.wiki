@@ -1,5 +1,5 @@
 
-[Back to Home](https://github.com/sh4rkman/SquadCalc/wiki)
+[ ◀️ Back to Home](https://github.com/sh4rkman/SquadCalc/wiki)
 
 ***
 
