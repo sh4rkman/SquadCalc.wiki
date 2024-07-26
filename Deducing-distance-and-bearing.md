@@ -14,7 +14,10 @@ $`Δx = x2 − x1 = 1000m − 400m = 600m`$
 $`Δy = x2 − x1 = 1000m − 800m = 200m `$  
 $`d = \sqrt{(600)²+(200)²} = \sqrt{400 000} = 632.46m`$ 
 
-<br><br>
+That target is precisely located 632.5m from the mortar.  
+_(and not 650m like the Squad leader marker you spent the last 2 minutes requesting is telling you.)_
+
+<br>
 
 # Finding Bearing
 
