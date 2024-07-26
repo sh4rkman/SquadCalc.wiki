@@ -1,8 +1,9 @@
 ## Welcome to the SquadCalc wiki!
 
-### Documentation 📖
-* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
+### Documentation 📖  
 * [Deducing Distance & Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing)
+* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
+
 
 ### Contribute 👋🏼
 * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour) 
