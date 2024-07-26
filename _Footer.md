@@ -1,1 +1,0 @@
-https://squadcalc.app
