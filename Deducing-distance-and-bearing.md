@@ -23,6 +23,9 @@ _(and not 650m like the Squad leader marker you spent the last 2 minutes request
 
 To find the angle between two points on a flat plane, given their coordinates, you can use the arctangent function (often denoted as atan2). This function computes the angle of the line connecting the two points with respect to the positive x-axis.
 
+![image](https://github.com/user-attachments/assets/141994f4-a502-4615-8ec2-f83d04f0a6af)
+
+
 The angle 𝜃 from P1 to P2 is calculated as follows:  
 $`θ=atan2(Δy,Δx)`$
 
