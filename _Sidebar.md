@@ -12,7 +12,10 @@
 * [Deducing Elevation](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation)
   * [Angle θ required to hit coordinate (x, y)](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#angle-%CE%B8-required-to-hit-coordinate-x-y)
   * [High / Low angles](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#high--low-angles)
-* Imprecision & MOA
+* Imprecision & MOA (WIP)
+  * Horizontal spread
+  * Vertical spread
+* Damage Radius (WIP)
 
 
 ***
