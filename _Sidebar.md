@@ -19,7 +19,7 @@
 
 ***
 
-### See also
+### See also 🕶️
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
 * [Licence](https://github.com/sh4rkman/SquadCalc/blob/master/LICENSE)
 
