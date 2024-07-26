@@ -46,11 +46,8 @@ and
 $`θ_{low} = \arctan{( \dfrac{v^2 - \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
 
 
-We now have the ability to calculate firing solution for high angles (regular mortars, m121) but also for weapon with less indirect fire (UB32, GRAD).
+We now have the ability to calculate firing solution for high angles (regular mortars, m121) but also for weapons with more direct fire (UB32, GRAD).
 We can now even choose what angle we want to shoot a weapon !
-
-![image](https://github.com/user-attachments/assets/6fa4bda1-5e68-4843-9c75-14fb49d5bf28)
-
 
 
 <p align="center">
