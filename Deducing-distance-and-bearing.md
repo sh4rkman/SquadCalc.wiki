@@ -33,6 +33,7 @@ $`θ = arctan2(200m, 600m)`$
 $`θ = 0.3218 rad = 18.43 ∘`$
 
 <p align="center">
+    <br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/">Home</a>.
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
