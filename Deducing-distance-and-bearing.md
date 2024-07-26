@@ -26,14 +26,14 @@ To find the angle between two points on a flat plane, given their coordinates, y
 The angle 𝜃 from P1 to P2 is calculated as follows:  
 $`θ=arctan2(Δy,Δx)`$
 
-In the same example seen before, we got : 
+In the same example seen before, we got :  
 $`θ = arctan2(Δy,Δx)`$  
 $`θ = arctan2(1000m - 800m, 1000m - 600m)`$  
 $`θ = arctan2(200m, 600m)`$  
 $`θ = 0.3218 rad = 18.43 ∘`$
 
 <p align="center">
-    <br>
+    <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/">Home</a>.
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
