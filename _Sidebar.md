@@ -1,5 +1,5 @@
-### Wiki's Home
-* [Home](https://github.com/sh4rkman/SquadCalc/wiki)
+
+[Back to Home](https://github.com/sh4rkman/SquadCalc/wiki)
 
 ***
 
@@ -22,3 +22,5 @@
 ### See also
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
 * [Licence](https://github.com/sh4rkman/SquadCalc/blob/master/LICENSE)
+
+***
