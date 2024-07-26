@@ -29,7 +29,7 @@ $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2
 $`θ = 1.305 rad = 1329.262 mil`$
 
 <p align="center">
-    <br>
+    <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>.
 </p>
