@@ -6,8 +6,8 @@ SquadCalc uses Squad SDK's heightmap to figure out the height of the weapon and 
 
 See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract an color heightmaps.
 
-<img src="image-4.png" alt="alt text" width="33%">
-<img src="image.png" alt="alt text" width="33%">
+![image](https://github.com/user-attachments/assets/d002f394-71a9-4ab2-98aa-f38c0280e6ca)
+![image](https://github.com/user-attachments/assets/cb0a2fee-18bc-4686-a702-7c6f0e59ddb6)
 
 ## Steps to Determine Height
 
@@ -43,3 +43,10 @@ getHeight(PositionA); // = 36m
 getHeight(PositionB); // = 11m
 HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
 ```
+
+
+<p align="center">
+    <br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>.
+</p>
