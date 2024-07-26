@@ -31,3 +31,9 @@ $`θ = arctan2(Δy,Δx)`$
 $`θ = arctan2(1000m - 800m, 1000m - 600m)`$  
 $`θ = arctan2(200m, 600m)`$  
 $`θ = 0.3218 rad = 18.43 ∘`$
+
+
+<p align="right">
+     Next: ➡️<a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>. 
+</p>
+
