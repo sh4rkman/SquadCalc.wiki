@@ -1,7 +1,7 @@
 ## Welcome to the SquadCalc wiki!
 
 ### Documentation 📖
-* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/FindingHeight)
+* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
 * [How mortars work](https://github.com/sh4rkman/SquadCalc/wiki/How-Squad-Mortars-Work) (WIP)
 
 ### Contribute 👋🏼
