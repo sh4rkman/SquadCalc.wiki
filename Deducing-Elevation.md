@@ -3,9 +3,9 @@
 Now that we know the distance, and the height difference between weapon and target, we can jump into [Projectile Motion calculations](https://en.wikipedia.org/wiki/Projectile_motion). Lets focus on the "Angle θ required to hit a (x, y) coordinate".
 
 
-### Angle θ required to hit coordinate (x, y)
+## Angle θ required to hit coordinate (x, y)
 
-
+From Wikipedia :  
 $`θ = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$
 
 where  : 
@@ -13,8 +13,6 @@ where  :
 * v is the weapon velocity, wich we can find in the SDK
 * x the distances between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance))  
 * y the height difference between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#steps-to-determine-height))  
-
-***
 
 ### Example
 
@@ -27,6 +25,33 @@ Using the gravity (9.78) and velocity (110m/s) found in the SDK for regular mort
 $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2 + 2 \times 0 \times 110^2)}}{9.78 \times 632.46} )} `$  
 
 $`θ = 1.305 rad = 1329.262 mil`$
+
+***
+
+## High / Low angles
+
+For every weapon and target firing solution, there is two possibilities : 
+1. a "high" angle, between 45° and 90°
+2. a "low" angle, between 0° and 45°
+
+
+![image](https://github.com/user-attachments/assets/74aa7636-eda9-4350-9fe0-f3b6d8f00c33)  
+_same velocity, two firing solution for the same targets._
+
+
+The wikipedia article isn't clear about it but the formula it gives only results in high angle, when in fact there is two formulas : 
+
+$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
+and  
+$`θ_{low} = \arctan{( \dfrac{v^2 - \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
+
+
+We now have the ability to calculate firing solution for high angles (regular mortars, m121) but also for weapon with less indirect fire (UB32, GRAD).
+We can now even choose what angle we want to shoot a weapon !
+
+![image](https://github.com/user-attachments/assets/6fa4bda1-5e68-4843-9c75-14fb49d5bf28)
+
+
 
 <p align="center">
     <br><br>
