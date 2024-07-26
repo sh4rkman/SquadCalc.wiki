@@ -119,5 +119,5 @@ Install it in a new folder in your GIMP modules path (usually C:\Program Files\G
 <p align="center">
     <br><br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>.
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>
 </p>
