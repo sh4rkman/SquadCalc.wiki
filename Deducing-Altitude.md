@@ -4,7 +4,7 @@
 
 SquadCalc uses Squad SDK's heightmap to figure out the height of the weapon and target positions on a map. The SquadCalc heightmap is a special version colored with a blue-to-red gradient, where the colors show different heights. 
 
-See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract an color heightmaps.
+See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract and color heightmaps.
 
 ![image](https://github.com/user-attachments/assets/d002f394-71a9-4ab2-98aa-f38c0280e6ca)
 ![image](https://github.com/user-attachments/assets/cb0a2fee-18bc-4686-a702-7c6f0e59ddb6)
