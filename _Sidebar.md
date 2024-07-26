@@ -4,7 +4,7 @@
 ***
 
 ### Documentation 📖
-* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/FindingHeight)
+* [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
 
 ***
 
