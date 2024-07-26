@@ -46,8 +46,8 @@ Thank you for helping make SquadCalc accessible to everyone!
 <p align="center">
     <br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour">Installation</a>.
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour">Installation</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Adding a new map</a>.
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Adding a new map</a>
     ➡️
 </p>
