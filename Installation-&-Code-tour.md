@@ -34,3 +34,8 @@ If you want to understand or edit webpack, jump into `/config/` and play with `w
 
 ![image](https://github.com/user-attachments/assets/7ca890d8-c53c-4cb4-8c34-3face115f9a8)
 
+<p align="center">
+    <br>
+    Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>.
+    ➡️
+</p>
