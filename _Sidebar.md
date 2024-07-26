@@ -1,0 +1,21 @@
+### Wiki's Home
+* [Home](https://github.com/sh4rkman/SquadCalc/wiki)
+
+***
+
+### Documentation
+* WIP
+
+
+***
+
+### Contribute
+* [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
+    * [Clone](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#clone-and-install)
+    * [Running in local](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#running-a-development-local-server)
+    * [Quick code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#quick-code-tour)
+* [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
+    * [Adding/correcting a Language](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#addingcorrecting-a-language)
+    * [Not into dev ?](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#not-into-dev-)
+
+***
