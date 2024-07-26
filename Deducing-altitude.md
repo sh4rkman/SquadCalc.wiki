@@ -49,4 +49,7 @@ HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
     <br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>.
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>.
+     ➡️
 </p>
