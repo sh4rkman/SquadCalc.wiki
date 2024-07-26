@@ -1,5 +1,3 @@
-**Trigger warning: maths.**
-
 # Finding distance
 
 When placing a weapon and a target on the map, squadmaps already know their x:y positions in meters on the map, therefore we can deduce it as follow :
@@ -16,6 +14,7 @@ $`Δx = x2 − x1 = 1000m − 400m = 600m`$
 $`Δy = x2 − x1 = 1000m − 800m = 200m `$  
 $`d = \sqrt{(600)²+(200)²} = \sqrt{400 000} = 632.46m`$ 
 
+<br><br>
 
 # Finding Bearing
 
