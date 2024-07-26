@@ -114,3 +114,10 @@ Install it in a new folder in your GIMP modules path (usually C:\Program Files\G
 ![image](https://user-images.githubusercontent.com/9431420/90962568-79153a00-e4b1-11ea-9e65-901c31517441.png)
 
 ![image](https://user-images.githubusercontent.com/9431420/90962578-86322900-e4b1-11ea-8dd1-23ebe20c04a2.png)
+
+
+<p align="center">
+    <br><br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>.
+</p>
