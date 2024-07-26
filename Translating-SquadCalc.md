@@ -11,7 +11,7 @@ Thank you for your interest in contributing to SquadCalc! You can help by adding
 * Go to the [SquadCalc repository](https://github.com/sh4rkman/SquadCalc) on GitHub.
 * Click on the “Fork” button to create a copy of the repository under your GitHub account.
 
-### 2. **Create Locale Files:**
+### 2. **Create Locale Files**
 
 * Navigate to the `/public/locales/` directory in your forked repository.
 * Create a new folder for your language using the appropriate [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes). For example, for Spanish, create a folder named `es`.
