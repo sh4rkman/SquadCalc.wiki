@@ -2,7 +2,7 @@
 
 ### Documentation 📖
 * [Deducing altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
-* [How mortars work](https://github.com/sh4rkman/SquadCalc/wiki/How-Squad-Mortars-Work) (WIP)
+* [Deducing Distance & Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing)
 
 ### Contribute 👋🏼
 * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour) 
