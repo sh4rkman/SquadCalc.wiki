@@ -35,9 +35,9 @@ $`θ = 0.3218 rad = 18.43 ∘`$
 <p align="center">
     <br><br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/">Home</a>.
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/">Home</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>.
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>
      ➡️
 </p>
 
