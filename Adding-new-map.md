@@ -73,7 +73,7 @@ Usually the levels of the exported heightmap are very broad, making the image pr
 
 ![image](https://user-images.githubusercontent.com/9431420/90961638-a4e0f180-e4aa-11ea-82d3-fce982ab8708.png)
 
-**Important!** Don't forget to add this information to the mapdata object in the repository! This information is very important, so that SquadMC can properly convert the pixel values back to the actual height.
+**Important!** Don't forget to add this information to the mapdata object in the repository! This information is very important, so that squadcalc can properly convert the pixel values back to the actual height.
 
 The image should now look like this:
 
