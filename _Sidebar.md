@@ -4,7 +4,7 @@
 ***
 
 ### Documentation 📖
-* WIP
+* [How SquadCalc Find the Heights of Weapon and Target](https://github.com/sh4rkman/SquadCalc/wiki/FindingHeight)
 
 ***
 
