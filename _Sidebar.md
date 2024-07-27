@@ -14,8 +14,9 @@
   * [High / Low angles](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#high--low-angles)
 * [Deducing Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread)
   * [Introduction to MOA](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#introduction-to-moa)
-  * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
   * [Vertical Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#vertical-spread)
+  * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
+
 * Damage Radius (WIP)
 
 
