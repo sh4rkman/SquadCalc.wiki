@@ -47,6 +47,31 @@ $`Distance = 12.6m `$
 
 ## Nitpicking even further : explosion height  
 
-We're almost here, but if we want to be perfectly accurate about the damage radius, we should take into account the fact that the explosive part of Unreal Explosion can be param
+We're almost here, but if we want to be perfectly accurate about the damage radius, we should take into account the fact that the explosive part of Unreal Engine Explosions are often set to explode above ground to avoid taking no damaage when the ground isn't perfectly flat. It means the radius is not exactly on the ground but sometimes 1, 2 or even 10 meters in the air in the case of M121 airburst rounds.  
 
+That means that now that we know the radius of the explosion that will remove 100hp, we need to find the flat 2d distance on the ground where this radius will catch a character size of 180cm.
+
+![image](https://github.com/user-attachments/assets/507e022a-2115-4c11-8963-3f927c9d5f68)
+
+Drawing the problem, we see a classic square triangle where we know two sides, [Pythagoras help](https://en.wikipedia.org/wiki/Pythagorean_theorem) ! 
+
+$` c^2= a^2 + b^2 `$   
+$` b = \sqrt{-a^2 + c^2} `$   
+
+Lets switch to the M121 airburst rounds for a practical example : they have a 10m kill radius but they also explode at 10m altitude : 
+a = 10m - character size
+c = 10m
+
+$` b = \sqrt{-(8.2^2) + 10^2} `$   
+$` b =  5.72m `$  
+
+Huge difference : drawing a 2d map, the kill radius is not 10m anymore now that we take explosion height into account, but 5.7m. For the other rounds the difference is less noticable because they explode closer to the ground but by implementing this quick formula we're now **very** precise and ingame accurate.
+
+
+
+<p align="center">
+    <br><br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
+</p>
  
