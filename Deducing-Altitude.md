@@ -69,7 +69,7 @@ If you still want to place your weapon on a bridge/building (again, you shouldn'
 
 
 <p align="center">
-    <br>
+    <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
