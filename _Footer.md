@@ -1,1 +1,1 @@
-_https://squadcalc.app/_ Wiki
+SquadCalc Wiki _(https://squadcalc.app)_ 
