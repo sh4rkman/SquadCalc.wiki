@@ -19,7 +19,7 @@ There is two main parameters that affect the size of the final elipse :
 
 **WIP**
 
-## Vorizontal spread
+## Vertical spread
 
 Vertical spread is the easiest to calculate : once we know that we need X elevation to hit a target we can simply ±MOA to that elevation and calculate the top to bottom radius the shots can possibly spread.
 
