@@ -1,3 +1,12 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
+     ➡️
+    <br><br>
+</p>
+
 # How SquadCalc find weapon's elevation to hit a target
 
 Now that we know the distance, and the height difference between weapon and target, we can jump into [Projectile Motion calculations](https://en.wikipedia.org/wiki/Projectile_motion). Lets focus on the "Angle θ required to hit a (x, y) coordinate".
