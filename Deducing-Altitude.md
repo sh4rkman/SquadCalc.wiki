@@ -32,10 +32,10 @@ Moreover, each map has a z-scaling value set in squad's SDK, from there we can d
 ```javascript
 
 /**
-* Calculate heights for a given LatLng Point
+* Calculate height for a given color and map z-scaling
 */
-getHeight(Position){
-    return (255 + color[0] - color[2]) * mapScaling;
+getHeight(color, mapZScaling){
+    return (255 + color[0] - color[2]) * mapZScaling;
 }
 
 
@@ -50,8 +50,8 @@ HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
 <p align="center">
     <br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>.
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>.
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
      ➡️
 </p>
