@@ -60,7 +60,7 @@ The numbers used here in this demonstration are roughly rounded and the results 
 Finding the horizontal spread is a bit tougher than vertical spread.  
 We want to find the arc length where the projectile can fall when aiming at the bearing ±MOA.  
 
-![image](https://github.com/user-attachments/assets/b4a7d1ce-f928-4048-bb01-bdcff33e8702)  
+![image](https://github.com/user-attachments/assets/280c082b-1c79-4315-9b3b-5d52011550ab)  
 Red: distance in 2d from weapon to target  
 Green: Same distance ±MOA  
 Black: The vertical dispersion we're trying to calculate
@@ -75,7 +75,7 @@ Where :
 * `r` is the radius (distance between weapon and target)
 * `θ` the arc angle (the MOA in our case)
 
-But we have a problem : it's tempting to think r is the distance in 2d between the weapon in target, but let's not forget that to reach the 632 meters between them, the shell will in fact make a long path in the air on the Y plan, making the projectile path a lot more than 632m.  
+But we have a problem : it's tempting to think `r` is the distance in 2d between the weapon in target, but let's not forget that to reach the 632 meters between them, the shell will in fact make a long path in the air on the z plan, making the projectile path a lot more than 632m.  
 
 ![image](https://github.com/user-attachments/assets/ee25734c-ec96-40ba-af97-b05bdcb58e76)  
 _we're looking for the green distance, not the red one!_
