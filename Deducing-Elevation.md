@@ -31,16 +31,17 @@ $`θ = 1.305 rad = 1329.262 mil`$
 
 ## High / Low angles
 
-For every weapon and target firing solution, there is two possibilities : 
+For every weapon and target solution, there is two firing solutions available : 
 1. a "high" angle, between 45° and 90°
 2. a "low" angle, between 0° and 45°
 
+Some weapons in Squad are locked ingame into a high angle, regular mortars for example can only shoot from 45° to 88.8°. But most vehicles can also be tilted or can already by default shoot at low angles.
 
 ![image](https://github.com/user-attachments/assets/74aa7636-eda9-4350-9fe0-f3b6d8f00c33)  
 _same initial velocity, two firing solutions._
 
 
-The wikipedia article isn't clear about it but the formula it gives only results in high angle, when in fact there is two formulas : 
+The wikipedia article isn't clear about it but the formula it gives only results in high angles, when in fact there is two formulas : 
 
 $`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
 and  
@@ -54,5 +55,5 @@ We can now even choose what angle we want to shoot a weapon !
 <p align="center">
     <br><br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>.
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>
 </p>
