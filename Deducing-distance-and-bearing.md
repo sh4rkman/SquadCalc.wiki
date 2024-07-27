@@ -1,3 +1,12 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/">Home</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>
+     ➡️
+    <br><br>
+</p>
+
 # Finding distance
 
 When placing a weapon and a target on the map, squadmaps already know their x:y positions in meters on the map, therefore we can deduce it as follow :
