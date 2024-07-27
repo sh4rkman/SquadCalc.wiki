@@ -63,7 +63,7 @@ We want to find the arc length where the projectile can fall when aiming at the 
 ![image](https://github.com/user-attachments/assets/b4a7d1ce-f928-4048-bb01-bdcff33e8702)  
 Red: distance in 2d from weapon to target  
 Green: Same distance ±MOA  
-Black: The vertical dispertion we're trying to calculate
+Black: The vertical dispersion we're trying to calculate
 
 ### Deducing the arc
 
@@ -99,13 +99,13 @@ To travel the 635m to the target, the projectile will have a path of 1366m !
 
 ### Back to the arc
 
-Let's return to calculating the length of the arc of horizontal dispertion now :  
+Let's return to calculating the length of the arc of horizontal dispersion now :  
 
 $` arclength= 2 \pi \times r \times \frac{θ}{360} `$   
 $` arclength= 2 \pi \times 1365,6 \times \frac{50/60}{360} `$   
 $` arclength= 19,9m `$   
 
-That's our Horizontal dispertion !
+That's our Horizontal dispersion !
 
 ## Drawing the final ellipse
 
