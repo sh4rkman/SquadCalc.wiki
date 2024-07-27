@@ -1,3 +1,12 @@
+<p align="center">
+    <br><br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
+     ➡️
+</p>
+
 ## Introduction to MOA
 
 Each weapon has an imprecision, measured in MOA. MOA (Minute of Angle) is a unit of angular measurement used to describe the spread of projectiles in terms of their angular deviation. One MOA is equal to 1/60th of a degree. Therefore, a weapon with a specification of 60 MOA has the potential to shoot with a deviation of ±1 degree.
