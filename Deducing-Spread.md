@@ -11,8 +11,7 @@ Both this spreads results in an ellipse arround the target where shots can theor
 ![image](https://github.com/user-attachments/assets/503c364e-d264-4cc1-89fc-004bcee99dab)  
 _"Stop or I’ll Shoot in Your General Direction"_ - UB-32
 
-There is two main parameters that affect the size of the final elipse :  
-**MOA**, but also the **weapon velocity** : The stronger a weapon shoot, the longer the projectile will flight and bigger the spread will be.
+There is two main parameters that affect the size of the final elipse : MOA and weapon velocity. For a weapon with the same MOA, a higher velocity results in covering more meters with the same angle variation, thus increasing the spread.
 
 
 ## Horizontal Spread
@@ -26,7 +25,7 @@ Vertical spread is the easiest to calculate : once we know that we need X elevat
 ![image](https://github.com/user-attachments/assets/c537e50f-3387-4b40-a385-edca3194e16d)
 
 
-Let's take our last example again : we found that to hit the target located in {x: 1000m, y: 1000m} from our weapon located in {x: 400m, y: 800m} with regular mortar we need to set the elevation to 1.305rad or 1329mil. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
+Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1329mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
 
 ```
 MOA = (MOA/2) / 60 // convert MOA in degrees
@@ -54,7 +53,7 @@ Where :
 $` minVerticalSpread = \frac{110^2 \times \sin{2 \times 1,298 }} {9.78} = 650,7m `$  
 $` maxVerticalSpread = \frac{110^2 \times \sin{2 \times 1.312 }} {9.78} = 605,1m `$  
 
-That's it. When shooting at a target located at 632m, shots will spread +18m and -27m, resulting in a overall 45 meters of vertical spread.
+That's it. When shooting at a target located at 632m, shots will spread `+18m` and `-27m`, resulting in a overall 45 meters of vertical spread.
 The numbers used here in this demonstration are roughly rounded and the results is not exactly the reality of what you will find in squadcalc, but you get the idea. 
 
 
