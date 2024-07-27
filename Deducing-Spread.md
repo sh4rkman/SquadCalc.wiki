@@ -1,10 +1,10 @@
 <p align="center">
-    <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
      ➡️
+    <br><br>
 </p>
 
 ## Introduction to MOA
