@@ -14,15 +14,11 @@ _"Stop or I’ll Shoot in Your General Direction"_ - UB-32
 There is two main parameters that affect the size of the final elipse : MOA and weapon velocity. For a weapon with the same MOA, a higher velocity results in covering more meters with the same angle variation, thus increasing the spread.
 
 
-## Horizontal Spread
-
-**WIP**
-
 ## Vertical spread
 
 Vertical spread is the easiest to calculate : once we know that we need X elevation to hit a target we can simply ±MOA to that elevation and calculate the top to bottom radius the shots can possibly spread.
 
-![image](https://github.com/user-attachments/assets/c537e50f-3387-4b40-a385-edca3194e16d)
+![image](https://github.com/user-attachments/assets/c1f3bc16-e364-4b8a-99be-55eeaf9b373d)
 
 
 Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1329mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
@@ -42,7 +38,7 @@ maxVerticalSpread = 1.305 + 50MOA = 1.305 + 0.007 = 1.312 rad (1336mil)
 
 Then we can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula : 
 
-$` distance = \frac{v^2 \times \sin{2θ}} {gravity}  `$
+$` distance = \frac{v^2 \times \sin{2θ}} {gravity}  `$  
 
 Where : 
 * `distance` is how far from the weapon shots will fall
@@ -55,6 +51,68 @@ $` maxVerticalSpread = \frac{110^2 \times \sin{2 \times 1.312 }} {9.78} = 605,1m
 
 That's it. When shooting at a target located at 632m, shots will spread `+18m` and `-27m`, resulting in a overall 45 meters of vertical spread.
 The numbers used here in this demonstration are roughly rounded and the results is not exactly the reality of what you will find in squadcalc, but you get the idea. 
+
+
+## Horizontal Spread
+
+### What are we looking for
+
+Finding the horizontal spread is a bit tougher than vertical spread.  
+We want to find the arc length where the projectile can fall when aiming at the bearing ±MOA.  
+
+![image](https://github.com/user-attachments/assets/b4a7d1ce-f928-4048-bb01-bdcff33e8702)  
+Red: distance in 2d from weapon to target  
+Green: Same distance ±MOA  
+Black: The vertical dispertion we're trying to calculate
+
+### Deducing the arc
+
+There's a formula that can find the [length of an arc](https://www.wikihow.com/Find-Arc-Length) if you know the radius and the angle :  
+
+$` arclength= 2 \pi \times r \times \frac{θ}{360} `$   
+
+Where : 
+* `r` is the radius (distance between weapon and target)
+* `θ` the arc angle (the MOA in our case)
+
+But we have a problem : it's tempting to think r is the distance in 2d between the weapon in target, but let's not forget that to reach the 632 meters between them, the shell will in fact make a long path in the air on the Y plan, making the projectile path a lot more than 632m.  
+
+![image](https://github.com/user-attachments/assets/ee25734c-ec96-40ba-af97-b05bdcb58e76)  
+_we're looking for the green distance, not the red one!_
+
+### Finding the path length of the trajectory
+
+We first need to calculate the Path Length of the Trajectory, and again [there's a formula for this](https://en.wikipedia.org/wiki/Projectile_motion#Total_Path_Length_of_the_Trajectory) :  
+
+$` L =  \frac{v^2}{g} \times (\sin(θ) + \cos^2(θ) \times \tanh^{-1}(\sin(θ) )`$   
+
+Where :
+* `v` is the weapon velocity
+* `θ` the angle of launch
+* `gravity = 9.78`
+
+Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1329mil) elevation we now have : 
+
+$` L =  \frac{110^2}{9.78} \times (\sin(1.305) + \cos^2(1.305) \times \tanh^{-1}(\sin(1.305) ) = 1365,6`$   
+
+To travel the 635m to the target, the projectile will have a path of 1366m !  
+
+### Back to the arc
+
+Let's return to calculating the length of the arc of horizontal dispertion now :  
+
+$` arclength= 2 \pi \times r \times \frac{θ}{360} `$   
+$` arclength= 2 \pi \times 1365,6 \times \frac{50/60}{360} `$   
+$` arclength= 19,9m `$   
+
+That's our Horizontal dispertion !
+
+## Drawing the final ellipse
+
+Now that we know the vertical & Horizontal dispersion, we can finally draw the spread ellipse around the target :  
+
+![image](https://github.com/user-attachments/assets/841bbaaa-f534-4b57-97dc-93222192aab3)
+
 
 
 <p align="center">
