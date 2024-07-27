@@ -17,6 +17,7 @@ There is two main parameters that affect the size of the final elipse :
 
 ## Horizontal Spread
 
+**WIP**
 
 ## Vorizontal spread
 
@@ -39,9 +40,6 @@ Regular mortars have a MOA of 50, which gives that when shooting at 1.305rad (13
 minVerticalSpread = 1.305 - 50MOA = 1.305 - 0.007 = 1,298 rad (1322mil)
 maxVerticalSpread = 1.305 + 50MOA = 1.305 + 0.007 = 1.312 rad (1336mil)
 ``` 
-
-
-
 
 Then we can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula : 
 
