@@ -1,3 +1,9 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
+    <br><br>
+</p>
+
 ## How does spash damage work in Squad
 
 In Unreal Engine, damage falloff is a feature that reduces the damage a weapon or ability deals based on the distance between the source and the target.  
