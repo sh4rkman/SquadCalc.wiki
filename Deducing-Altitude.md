@@ -1,3 +1,12 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing">Deducing Distance & Bearing</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
+     ➡️
+    <br><br>
+</p>
+
 # How SquadCalc Find the Heights of Weapon and Target
 
 Now that we found the distance and the angle between weapon and target, we can already calculate the elevation angle to hit the target. But what if the target is up a 30 meters hill ? The distance we have is stricly on 2 dimensions, we have no information about the third dimension : height (or altitude, call it what you want).
