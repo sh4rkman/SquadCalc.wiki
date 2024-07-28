@@ -1,4 +1,4 @@
-## 
+
 
 Geowizarding ! You'll need to install QGIS for this guide, head over to https://qgis.org/download/ first.
 
