@@ -28,7 +28,7 @@
 
 # Dev & Contribute 👋🏼
 
-* [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
+* [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
     * [Clone](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#clone-and-install)
     * [Running in local](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#running-a-development-local-server)
     * [Quick code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#quick-code-tour)
