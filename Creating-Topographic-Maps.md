@@ -38,13 +38,14 @@ In `cpt-city > topography` i usually use `nrwc`
 ![image](https://github.com/user-attachments/assets/ca9f834d-b640-4b53-bf77-7557aa4282ff)
 
 
-### Blending everything 
+## Blending everything 
 
-
-We an now mix all this layer (or just a few of them together) by applying a blending mode `overlay`: 
+We now have three layers that we can blend together to make the topographic map of our choice.
+I generally choose to mix all three together by applying a blending mode `overlay`: 
 
 ![image](https://github.com/user-attachments/assets/55281b80-edc5-4690-845a-974b64076395)
 
+Transparency & contrast can be tweeked before exporting at this point.
 
 ## Exporting  
 
