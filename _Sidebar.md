@@ -21,8 +21,8 @@
 
 ### Maps 🗺️
 * [Extracting Map & Heightmap](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
-* [Creating TerrainMap](https://github.com/sh4rkman/SquadCalc/wiki/Creating-TerrainMap)
-
+* [Creating Terrain Map](https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map)
+* [Creating Topographic Map](https://github.com/sh4rkman/SquadCalc/wiki/Creating-Topographic-Maps)
 
 ***
 
