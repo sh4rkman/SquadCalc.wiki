@@ -1,0 +1,50 @@
+Now that we have a nice hillshaded version of the heightmap, let's play with other possibilities
+
+
+## Creating the contours layer
+
+Duplicate the hillshading layer created previously and rename them to keep track : 
+
+![image](https://github.com/user-attachments/assets/dd19af98-95ab-4d55-99e6-e1196619c6d8)
+
+Edit the newly duplicated "contours" layer styling and select "Contours".  
+Now play with the `Contour Interval` until you find the sweet spot between visibility and slope information :  
+
+![image](https://github.com/user-attachments/assets/49eacc24-7bec-4582-938c-2b3c3fac8918)
+
+## Add some colors
+
+Duplicate another layer and  rename it "color"  
+
+Now in the layer styling panel, select "Singleband pseudocolor", and in the color ramp select "Create a new Color Ramp"
+
+![image](https://github.com/user-attachments/assets/ba867db5-9bc0-4bce-8a92-49e2af003a0a)
+
+From here you can select any color ramp of your test, i personnaly use the catalog `cpt-city` :  
+
+![image](https://github.com/user-attachments/assets/e8c5db4c-3a27-4584-a02e-3501da32b96f)
+
+In `cpt-city > topography` i usually use `nrwc`  
+
+![image](https://github.com/user-attachments/assets/d74150fe-324c-4d1a-bc52-fd99baeebcc1)
+
+
+### Blending everything 
+
+
+We an now mix all this layer (or just a few of them together) by applying a blending mode `overlay`: 
+
+![image](https://github.com/user-attachments/assets/55281b80-edc5-4690-845a-974b64076395)
+
+
+## Exporting  
+
+Project > Import/Export > Export Map to Image                 
+
+![image](https://github.com/user-attachments/assets/790a7c3b-0abd-47a8-8878-05174bba9606)
+
+Calculate the coordinates to export by selecting the current layer, and enter a high enough DPI so that the exported image is at least 4096x4096.
+
+![image](https://github.com/user-attachments/assets/9cd0b5c2-b958-4871-8605-384c429cb2ff)
+
+Save as .wepb
