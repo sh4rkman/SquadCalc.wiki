@@ -35,6 +35,8 @@ In `cpt-city > topography` i usually use `nrwc`
 
 ![image](https://github.com/user-attachments/assets/d74150fe-324c-4d1a-bc52-fd99baeebcc1)
 
+![image](https://github.com/user-attachments/assets/ca9f834d-b640-4b53-bf77-7557aa4282ff)
+
 
 ### Blending everything 
 
@@ -54,7 +56,7 @@ Calculate the coordinates to export by selecting the current layer, and enter a 
 
 ![image](https://github.com/user-attachments/assets/9cd0b5c2-b958-4871-8605-384c429cb2ff)
 
-Save as .wepb
+Save as .wepb.
 
 
 <p align="center">
