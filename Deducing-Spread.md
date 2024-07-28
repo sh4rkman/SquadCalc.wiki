@@ -47,13 +47,13 @@ maxVerticalSpread = 1.305 + 50MOA = 1.305 + 0.007 = 1.312 rad (1336mil)
 
 Then we can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula : 
 
-$` distance = \frac{v^2 \times \sin{2θ}} {gravity}  `$  
+$` distance = \frac{v^2 \times \sin{(2θ)}} {g}  `$  
 
 Where : 
 * `distance` is how far from the weapon shots will fall
 * `v` is the weapon velocity
 * `θ` the angle we find with the deviation
-* `gravity = 9.78`
+* `g` is the gravity (9.78)`
 
 $` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
 $` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
