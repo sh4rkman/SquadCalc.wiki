@@ -51,7 +51,7 @@ Transparency & contrast can be tweeked before exporting at this point.
 
 Project > Import/Export > Export Map to Image                 
 
-![image](https://github.com/user-attachments/assets/790a7c3b-0abd-47a8-8878-05174bba9606)
+![image](https://github.com/user-attachments/assets/1b5fd69f-15ab-4702-a725-3aee4ac915d7)
 
 Calculate the coordinates to export by selecting the current layer, and enter a high enough DPI so that the exported image is at least 4096x4096.
 
