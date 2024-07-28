@@ -1,3 +1,10 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
+    <br><br>
+</p>
+
+
 Now that we have a nice hillshaded version of the heightmap, let's play with other possibilities
 
 
@@ -48,3 +55,10 @@ Calculate the coordinates to export by selecting the current layer, and enter a 
 ![image](https://github.com/user-attachments/assets/9cd0b5c2-b958-4871-8605-384c429cb2ff)
 
 Save as .wepb
+
+
+<p align="center">
+    <br><br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
+</p>
