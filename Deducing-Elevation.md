@@ -34,7 +34,7 @@ Using the gravity (9.78) and velocity (110m/s) found in the SDK for regular mort
 $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2 + 2 \times 0 \times 110^2)}}{9.78 \times 632.46} )} `$  
 $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2})}{9.78 \times 632.46} )} `$  
 
-$`θ = 1.305 rad = 1329.262 mil`$
+$`θ ≃ 1.305 rad ≃ 1327 mil`$
 
 ***
 
