@@ -15,7 +15,7 @@ When placing a weapon and a target on the map, squadmaps already know their x:y 
 _https://en.wikipedia.org/wiki/Euclidean_distance_
 
 
-Suppose you want to find the distance between :
+Suppose we want to find the distance between :
 * Mortar : (x: 400m, y: 800m)
 * Target : (x: 1000m, y: 1000m)
 
