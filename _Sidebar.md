@@ -17,7 +17,7 @@
   * [Introduction to MOA](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#introduction-to-moa)
   * [Vertical Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#vertical-spread)  
   * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
-* [Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius)
+* [Deducing Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius)
 
 ## Maps 🗺️
 * [Extracting Map & Heightmap](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
