@@ -30,7 +30,7 @@ Vertical spread is the easiest to calculate : once we know that we need X elevat
 ![image](https://github.com/user-attachments/assets/c1f3bc16-e364-4b8a-99be-55eeaf9b373d)
 
 
-Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1329mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
+Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1327mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
 
 ```
 MOA = (MOA/2) / 60 // convert MOA in degrees
@@ -55,12 +55,10 @@ Where :
 * `θ` the angle we find with the deviation
 * `gravity = 9.78`
 
-$` minVerticalSpread = \frac{110^2 \times \sin{2 \times 1,298 }} {9.78} = 650,7m `$  
-$` maxVerticalSpread = \frac{110^2 \times \sin{2 \times 1.312 }} {9.78} = 605,1m `$  
+$` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
+$` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
 
-That's it. When shooting at a target located at 632m, shots will spread `+18m` and `-27m`, resulting in a overall 45 meters of vertical spread.
-The numbers used here in this demonstration are roughly rounded and the results is not exactly the reality of what you will find in squadcalc, but you get the idea. 
-
+That's it. When shooting at a target located at 632m, shots will spread `+15m` and `-16m`, resulting in a overall 30.9 meters of vertical spread.
 
 ## Horizontal Spread
 
@@ -100,9 +98,9 @@ Where :
 * `θ` the angle of launch
 * `gravity = 9.78`
 
-Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1329mil) elevation we now have : 
+Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1327mil) elevation we now have : 
 
-$` L =  \frac{110^2}{9.78} \times (\sin(1.305) + \cos^2(1.305) \times \tanh^{-1}(\sin(1.305) ) = 1365,6`$   
+$` L =  \frac{110^2}{9.78} \times (\sin(1.305) + \cos^2(1.305) \times \tanh^{-1}(\sin(1.305) ) ≃ 1365,6`$   
 
 To travel the 635m to the target, the projectile will have a path of 1366m !  
 
@@ -110,17 +108,19 @@ To travel the 635m to the target, the projectile will have a path of 1366m !
 
 Let's return to calculating the length of the arc of horizontal dispersion now :  
 
-$` arclength= 2 \pi \times r \times \frac{θ}{360} `$   
-$` arclength= 2 \pi \times 1365,6 \times \frac{50/60}{360} `$   
-$` arclength= 19,9m `$   
+$` arclength = 2 \pi \times r \times \frac{θ}{360} `$   
+$` arclength = 2 \pi \times 1365,6 \times \frac{50/60}{360} `$   
+$` arclength ≃ 19,9m `$   
 
 That's our Horizontal dispersion !
 
 ## Drawing the final ellipse
 
 Now that we know the vertical & Horizontal dispersion, we can finally draw the spread ellipse around the target :  
+Vertical Spread = 30.9m
+Horizontal Spread = 19.9m
 
-![image](https://github.com/user-attachments/assets/841bbaaa-f534-4b57-97dc-93222192aab3)
+![image](https://github.com/user-attachments/assets/92f40bfb-7347-40ab-a323-b13091bae896)
 
 
 
