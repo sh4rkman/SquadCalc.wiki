@@ -18,7 +18,7 @@ npm run start
 ```
 ### Bundling for production
 
-The folowing scripts will build a production-ready bundle in the `/dist/` folder , see ()
+The folowing scripts will build a production-ready bundle in the `/dist/` folder , see [this](https://github.com/sh4rkman/SquadCalc/wiki/Installation-%26-Code-tour/_edit).
 ```
 npm run build:dev
 npm run build:prod
