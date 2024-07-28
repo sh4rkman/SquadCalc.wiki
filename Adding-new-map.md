@@ -1,7 +1,4 @@
 <p align="center">
-    ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
-     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
      ➡️
     <br><br>
