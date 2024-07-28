@@ -4,7 +4,8 @@
 
 ***
 
-### How It Works 🤔
+## How It Works 🤔
+### Calculations 🧮
 * [Deducing Distance & Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing)
   * [Finding Distance](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance)
   * [Finding Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-bearing)
@@ -18,10 +19,14 @@
   * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
 * [Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius)
 
+### Maps 🗺️
+* [Extracting Map & Heightmap](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
+* [Creating TerrainMap](https://github.com/sh4rkman/SquadCalc/wiki/Creating-Bumpmap)
+
 
 ***
 
-### Contribute 👋🏼
+## Dev & Contribute 👋🏼
 
 * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
     * [Clone](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#clone-and-install)
@@ -30,12 +35,9 @@
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
     * [Adding/correcting a Language](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#addingcorrecting-a-language)
     * [Not into dev ?](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#not-into-dev-)
-* [Adding a new map](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
 
 
-***
-
-### See also 🕶️
+## See also 🕶️
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
 * [Licence](https://github.com/sh4rkman/SquadCalc/blob/master/LICENSE)
 
