@@ -39,7 +39,7 @@ minVerticalSpread = 1.305 - MOA
 maxVerticalSpread = 1.305 + MOA
 ``` 
 
-Regular mortars have a MOA of 50, which gives that when shooting at 1.305rad (1329mil) shots will actually be shot between :  
+Regular mortars have a MOA of 50, which gives that when shooting at 1.305rad (1327mil) shots will actually be shot between :  
 ```
 minVerticalSpread = 1.305 - 50MOA = 1.305 - 0.007 = 1,298 rad (1322mil)
 maxVerticalSpread = 1.305 + 50MOA = 1.305 + 0.007 = 1.312 rad (1336mil)
