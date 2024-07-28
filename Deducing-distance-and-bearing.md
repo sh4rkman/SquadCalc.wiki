@@ -42,7 +42,7 @@ In the same example seen before, we got :
 $`θ = atan2(Δy,Δx)`$  
 $`θ = atan2(1000m - 800m, 1000m - 600m)`$  
 $`θ = atan2(200m, 600m)`$  
-$`θ = 0.3218 rad = 18.43°`$
+$`θ = 0.3218 rad ≃ 18.4°`$
 
 <p align="center">
     <br><br>
