@@ -33,7 +33,9 @@ Save as .wepb
 
 # Blending Minimap & Bumpmap together
 
-Resize the bumpmap to 4096x4096
+Now that we have our bumpmap, jump on your favorite photo editor to merge it into the base minimap. I use paint.net here but feel free to use gimp/ps if you prefere.
+
+Resize the bumpmap to 4096x4096 :
 
 ![image](https://github.com/user-attachments/assets/cf001c5b-7a5b-4b1e-a704-dccffb0eadd9)
 
