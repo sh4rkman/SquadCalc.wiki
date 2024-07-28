@@ -64,9 +64,14 @@ Drawing the problem, we see a classic square triangle where we know two sides, [
 $` c^2= a^2 + b^2 `$   
 $` b = \sqrt{-a^2 + c^2} `$   
 
-Lets switch to the M121 airburst rounds for a practical example : they have a 10m kill radius but they also explode at 10m altitude : 
-a = 10m - character size
-c = 10m
+Lets switch to the M121 airburst rounds for a practical example : they have a 10m kill radius but they also explode at 10m altitude :  
+$`a = 10m - character size `$  
+$`a = 10m - 1.8m `$  
+$`a = 8.2m `$  
+
+$`c = 100damageRadius = 10m `$
+
+***
 
 $` b = \sqrt{-(8.2^2) + 10^2} `$   
 $` b =  5.72m `$  
