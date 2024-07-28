@@ -41,7 +41,7 @@ Let's try this scary formula with regular mortar :
 * damage falloff : 7  
 
 We want to find the distance from impact where the enemy will take 100hp (aka the killzone) :  
-
+  
 $`100damageDistance = 40 - ( \dfrac{100}{350}^{\frac{1}{7}} \times 40) `$   
 $`100damageDistance  = 6.55m `$  
 
