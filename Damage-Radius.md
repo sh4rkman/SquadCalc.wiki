@@ -53,7 +53,7 @@ $`Distance = 12.6m `$
 
 ## Nitpicking even further : explosion height  
 
-We're almost here, but if we want to be perfectly accurate about the damage radius, we should take into account the fact that the explosive part of Unreal Engine Explosions are often set to explode above ground to avoid taking no damaage when the ground isn't perfectly flat. It means the radius is not exactly on the ground but sometimes 1, 2 or even 10 meters in the air in the case of M121 airburst rounds.  
+We're almost here, but if we want to be perfectly accurate about the damage radius, we should take into account the fact that the explosive part of Unreal Engine Explosions are often set to explode above ground to avoid taking no damage when the ground isn't perfectly flat. It means the radius is not exactly on the ground but sometimes 1, 2 or even 10 meters in the air in the case of M121 airburst rounds.  
 
 That means that now that we know the radius of the explosion that will remove 100hp, we need to find the flat 2d distance on the ground where this radius will catch a character size of 180cm.
 
