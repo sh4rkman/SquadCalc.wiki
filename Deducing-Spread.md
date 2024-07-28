@@ -57,7 +57,7 @@ Where :
 
 $` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
 $` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
-$` TotalVerticalSpread = 647.04 - 616.09m ≃ 30.9m `$  
+$` totalVerticalSpread = 647.04 - 616.09 ≃ 30.9m `$  
 
 That's it. When shooting at a target located at 632m, shots will spread `+15m` and `-16m`, resulting in a overall 30.9 meters of vertical spread.
 
