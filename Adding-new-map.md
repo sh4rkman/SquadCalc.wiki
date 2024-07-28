@@ -1,3 +1,12 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
+     ➡️
+    <br><br>
+</p>
+
 This guide was originally written by Endebert for https://github.com/Endebert/squadmc-maps, it has been slightly adapted for squadcalc.app
 
 ***
@@ -119,5 +128,8 @@ Install it in a new folder in your GIMP modules path (usually C:\Program Files\G
 <p align="center">
     <br><br>
     ⬅️
-     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
+     ➡️
 </p>
