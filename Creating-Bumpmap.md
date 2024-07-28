@@ -31,3 +31,16 @@ Save as .wepb
 
 ![image](https://github.com/user-attachments/assets/2ab56f48-4b55-41b4-a222-ff28490fddc0)
 
+# Blending Minimap & Bumpmap together
+
+Resize the bumpmap to 4096x4096
+
+![image](https://github.com/user-attachments/assets/cf001c5b-7a5b-4b1e-a704-dccffb0eadd9)
+
+Now that minimap & bumpmap have the same size we can add them on top of eachothers and use an "overlay" blending mode :
+
+![image](https://github.com/user-attachments/assets/82b7faa2-5544-4d8b-b8e1-e4924f296334)
+
+***
+
+Voila.
