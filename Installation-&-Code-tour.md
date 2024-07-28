@@ -1,3 +1,9 @@
+<p align="center">
+    Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc">Translating SquadCalc</a>.
+    ➡️
+    <br><br>
+</p>
+
 Want to fork, clone, contribute ? Here's a quick overview.
 
 ## Clone and install
