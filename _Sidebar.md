@@ -39,6 +39,6 @@
 
 # See also 🔍
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
-* [Licence](https://github.com/sh4rkman/SquadCalc/blob/master/LICENSE)
+* [Licence](https://github.com/sh4rkman/SquadCalc?tab=MIT-1-ov-file#readme)
 
 <br>
