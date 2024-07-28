@@ -42,14 +42,14 @@ Let's try this scary formula with regular mortar :
 
 We want to find the distance from impact where the enemy will take 100hp (aka the killzone) :  
 
-$`Distance = 40 - ( \dfrac{100}{350}^{\frac{1}{7}} \times 40) `$   
-$`Distance = 6.55m `$  
+$`100damageDistance = 40 - ( \dfrac{100}{350}^{\frac{1}{7}} \times 40) `$   
+$`100damageDistance  = 6.55m `$  
 
 The mortar will deal 100 damage to anyone in a 6,55 meter radius from the impact !  
 We can do the same for let's say 25 damage : 
 
-$`Distance = 40 - ( \dfrac{25}{350}^{\frac{1}{7}} \times 40) `$   
-$`Distance = 12.6m `$  
+$`25damageDistance = 40 - ( \dfrac{25}{350}^{\frac{1}{7}} \times 40) `$   
+$`25damageDistance = 12.6m `$  
 
 ## Nitpicking even further : explosion height  
 
