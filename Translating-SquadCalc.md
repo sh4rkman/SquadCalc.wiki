@@ -1,3 +1,10 @@
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour">Installation</a>
+    <br><br>
+</p>
+
+
 Thank you for your interest in contributing to SquadCalc! You can help by adding support for new languages or by correcting existing translations. Here’s how you can get involved:
 
 
@@ -47,7 +54,4 @@ Thank you for helping make SquadCalc accessible to everyone!
     <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour">Installation</a>
-     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Adding a new map</a>
-    ➡️
 </p>
