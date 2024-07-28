@@ -1,0 +1,33 @@
+
+## Open QGIS and create a new project
+
+Add the SquadSDK heightmap into the project, and open the layer styling Panel : 
+
+![image](https://github.com/user-attachments/assets/019feddb-b3be-43ad-9a84-9efb79f76c66)
+
+## Hillshading the heightmap  
+
+Now switch the styling from "Singleband grey" to "Hillshade".  
+Lets tweak the hillshading a bit :  
+* reduce z-factor to a smaller value, usually 0.01/0.02, until it look nice (it's surely possible to deduce the z-factor from the SquadSDK but since it's mostly for a nice visual effect i do it manually until i find the result nice)  
+* tick "Multidirectional" if you feel the shading looks better when light is coming from every direction
+* set zoomed in/out resampling to "Cubic 4x4"
+* tick "Early resampling"
+
+
+![image](https://github.com/user-attachments/assets/c6a4d849-25b4-417e-9223-9aa0adc1d3ab)
+
+## Exporting  
+
+Project > Import/Export > Export Map to Image                 
+
+![image](https://github.com/user-attachments/assets/790a7c3b-0abd-47a8-8878-05174bba9606)
+
+Calculate the coordinates to export by selecting the current layer, and enter a high enough DPI so that the exported image is at least 4096x4096.
+
+![image](https://github.com/user-attachments/assets/9cd0b5c2-b958-4871-8605-384c429cb2ff)
+
+Save as .wepb
+
+![image](https://github.com/user-attachments/assets/2ab56f48-4b55-41b4-a222-ff28490fddc0)
+
