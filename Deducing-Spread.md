@@ -129,6 +129,6 @@ Now that we know the vertical & Horizontal dispersion, we can finally draw the s
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Damage-Radius">Deducing Damage Radius</a>
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius">Deducing Damage Radius</a>
      ➡️
 </p>
