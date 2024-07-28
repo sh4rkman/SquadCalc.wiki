@@ -65,6 +65,6 @@ Voila.
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Topographic Map</a>
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Topographic-Maps">Creating Topographic Map</a>
      ➡️
 </p>
