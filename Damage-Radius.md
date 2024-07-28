@@ -87,5 +87,8 @@ Huge difference : drawing a 2d map, the kill radius is not 10m anymore now that 
     <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
+     ➡️
 </p>
- 
+
