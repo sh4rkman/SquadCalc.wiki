@@ -18,10 +18,10 @@ From Wikipedia :
 $`θ = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$
 
 where  : 
-* g is the ingame gravity
-* v is the weapon velocity, wich we can find in the SDK
-* x the distances between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance))  
-* y the height difference between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#steps-to-determine-height))  
+* `g` is the ingame gravity
+* `v` is the weapon velocity, wich we can find in the SDK
+* `x` the distances between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance))  
+* `y` the height difference between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#steps-to-determine-height))  
 
 ### Example
 
