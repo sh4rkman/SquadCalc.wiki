@@ -1,4 +1,11 @@
-
+<p align="center">
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Topographic Map</a>
+     ➡️
+    <br><br>
+</p>
 
 Geowizarding ! You'll need to install QGIS for this guide, head over to https://qgis.org/download/ first.
 
@@ -49,3 +56,13 @@ Now that minimap & bumpmap have the same size we can add them on top of eachothe
 ***
 
 Voila.
+
+
+<p align="center">
+    <br><br>
+    ⬅️
+     Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
+     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Topographic Map</a>
+     ➡️
+</p>
