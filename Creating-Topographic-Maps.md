@@ -19,7 +19,7 @@ Now play with the `Contour Interval` until you find the sweet spot between visib
 
 ![image](https://github.com/user-attachments/assets/49eacc24-7bec-4582-938c-2b3c3fac8918)
 
-## Add some colors
+## Adding some colors
 
 Duplicate another layer and  rename it "color"  
 
