@@ -5,7 +5,7 @@
 </p>
 
 
-Now that we have a nice hillshaded version of the heightmap, let's play with other possibilities
+Now that we have a nice hillshaded version of the heightmap, let's create a topographic/contours map.
 
 
 ## Creating the contours layer
