@@ -46,7 +46,7 @@ We know now that when shooting at 1327mil, shots will actually spread like we we
 
 ### Finding the spread distance in meters  
 
-OK but what does this angle actually means once around the targets ?  
+OK but what does this angles actually mean on the ground ?  
 We can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula :  
 
 $` distance = \frac{v^2 \times \sin{(2θ)}} {g}  `$  
