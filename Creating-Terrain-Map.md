@@ -9,7 +9,16 @@
 
 
 
-Geowizarding ! You'll need to install QGIS for this guide, head over to https://qgis.org/download/ first.
+## Introduction 
+
+![ezgif-6-9ac3342223](https://github.com/user-attachments/assets/969bf430-a332-4bb0-9fa8-882697d8cdc8)
+
+Squad minimaps are cruelly lacking in visibility and understanding of the terrain.  
+Let's fix that my extracting from the heightmap file a "bumpmap" or "terrainmap" that we will merge into the existing basemap.
+
+You'll need to install QGIS for this guide, head over to https://qgis.org/download/ first.
+
+
 
 ## Open QGIS and create a new project
 
@@ -17,21 +26,27 @@ Add the SquadSDK heightmap into the project, and open the layer styling Panel :
 
 ![image](https://github.com/user-attachments/assets/019feddb-b3be-43ad-9a84-9efb79f76c66)
 
+
+
 ## Hillshading the heightmap  
 
-Now switch the styling from "Singleband grey" to "Hillshade".  
+Now switch the styling from `Singleband grey` to `Hillshade`.  
+
+![image](https://github.com/user-attachments/assets/828d3055-066d-471f-8c00-717a4a4d3b03)   
+
+
 Lets tweak the hillshading a bit :  
-* reduce z-factor to a smaller value, usually 0.01/0.02, until it look nice (it's surely possible to deduce the z-factor from the SquadSDK but since it's mostly for a nice visual effect i do it manually until i find the result nice)  
-* tick "Multidirectional" if you feel the shading looks better when light is coming from every direction
-* set zoomed in/out resampling to "Cubic 4x4"
-* tick "Early resampling"
+* reduce `Z Factor` to a smaller value, usually 0.01/0.02, until it look nice (it's surely possible to deduce the z-factor from the SquadSDK but i do it manually until i'm pleased with the result. If you understand how to match this Z Factor with SquadSDK z-scaling, come tell me)  
+* tick `Multidirectional` if you feel the shading looks better when light is coming from every direction
+* set zoomed in/out resampling to `Cubic 4x4`
+* tick `Early resampling`
 
 
 ![image](https://github.com/user-attachments/assets/c6a4d849-25b4-417e-9223-9aa0adc1d3ab)
 
 ## Exporting  
 
-Project > Import/Export > Export Map to Image                 
+`Project` > `Import/Export` > `Export Map to Image`                 
 
 ![image](https://github.com/user-attachments/assets/790a7c3b-0abd-47a8-8878-05174bba9606)
 
