@@ -126,6 +126,33 @@ Horizontal Spread = 19.9m
 ![image](https://github.com/user-attachments/assets/92f40bfb-7347-40ab-a323-b13091bae896)
 
 
+## Sidenotes on Spread & how it is tied to distance 
+
+![image](https://github.com/user-attachments/assets/172b2f86-0e46-4e0c-9fb6-608b614ebc19)
+![image](https://github.com/user-attachments/assets/b061cc54-9987-49df-9efb-f5a5cc2e6d06)
+![image](https://github.com/user-attachments/assets/c1bc5084-df1b-4e5c-92c8-23b7a67e5f69)  
+_Spreads comes in all shapes and sizes_
+
+
+
+### Horizontal Spread
+
+As we saw previously, the horizontal spread is tied to the length of the projectile path, that means : 
+* for weapon shooting at high angles (45-90°) the horizontal spread barely change since the projectile always have a long path.
+* for weapon shooting at low angles (0-45°) the horizontal spread is higher the further the target is.
+
+![image](https://github.com/user-attachments/assets/6e96b35e-891f-4e1e-87c0-11840dfd090a)
+
+### Vertical Spread
+
+Vertical on the other hand is very linear : the closer you are to 45°, the less vertical spread your shots will have. At high range, the ratio degree-distance covered because very small, considerably reducing the effect of spread. (a 20mil deviation is less than one meter when shooting at max range, when it can represent 10m at close range!)  
+
+That means that sometimes shooting at very long range (45°) vertical spread will be null :  
+ 
+![image](https://github.com/user-attachments/assets/8dcec88f-f9e9-4c8f-9af0-f83ce6bcb035)  
+_At 45.6° shots are falling in a straight line, that's less than 1m vertical spread!_
+
+
 
 <p align="center">
     <br><br>
