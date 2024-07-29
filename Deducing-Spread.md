@@ -9,7 +9,7 @@
 
 ## Introduction to MOA
 
-Each weapon has an imprecision, measured in MOA. MOA (Minute of Angle) is a unit of angular measurement used to describe the spread of projectiles in terms of their angular deviation. One MOA is equal to 1/60th of a degree. Therefore, a weapon with a specification of 60 MOA has the potential to shoot with a deviation of ±1 degree.
+Each weapon has an imprecision, measured in MOA. MOA (Minute of Angle) is a unit of angular measurement used to describe the spread of projectiles in terms of their angular deviation. One MOA is equal to `1/60th` of a degree. Therefore, a weapon with a specification of 60 MOA has the potential to shoot with a deviation of ±1 degree.
 
 Now, we have to understand that the imprecision affect both our bearing and elevation angle : 
 * when aiming straight to a target the shots can deviate left and right from my bearing : that's the horizontal spread
@@ -29,23 +29,25 @@ Vertical spread is the easiest to calculate : once we know that we need X elevat
 
 ![image](https://github.com/user-attachments/assets/c1f3bc16-e364-4b8a-99be-55eeaf9b373d)
 
+### Finding the angles of spread
 
-Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1327mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at ±MOA :  
-
-```
-MOA = (MOA/2) / 60 // convert MOA in degrees
-MOA = (MOA * Math.PI) / 180 // convert MOA in radians
-minVerticalSpread = 1.305 - MOA
-maxVerticalSpread = 1.305 + MOA
-``` 
+Let's take our last example again : we found that to hit the target located in `{x: 1000m, y: 1000m}` from our weapon located in `{x: 400m, y: 800m}` with regular mortar we need to set the elevation to 1.305rad (1327mil) to cover the 632m between target and mortar. We just need to add the mortar's MOA to that angle and calculate the distance shots will reach at +MOA/2 and -MOA/2. 
 
 Regular mortars have a MOA of 50, which gives that when shooting at 1.305rad (1327mil) shots will actually be shot between :  
-```
-minVerticalSpread = 1.305 - 50MOA = 1.305 - 0.007 = 1,298 rad (1322mil)
-maxVerticalSpread = 1.305 + 50MOA = 1.305 + 0.007 = 1.312 rad (1336mil)
-``` 
 
-Then we can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula : 
+Lets convert our current MOA to radian first:   
+$` moa = ((50/60) \times \pi ) / 180 ≃ 0.0145444 rad `$   
+
+Now ± half this MOA to our current elevation:  
+$` minVerticalSpreadAngle =  elevation - moa/2 = 1.305 - 0.00727 ≃ 1.298 rad (1322mil) `$   
+$` maxVerticalSpreadAngle =  elevation + moa/2 = 1.305 + 0.00727 ≃ 1.312 rad (1336mil) `$   
+
+We know now that when shooting at 1327mil, shots will actually spread like we were shooting between 1322-1336mil.  
+
+### Finding the spread distance in meters  
+
+OK but what does this angle actually means once around the targets ?  
+We can reverse the formula previous used to find the angle to reach coordinates and use the [range of a projectile](https://en.wikipedia.org/wiki/Range_of_a_projectile) formula :  
 
 $` distance = \frac{v^2 \times \sin{(2θ)}} {g}  `$  
 
