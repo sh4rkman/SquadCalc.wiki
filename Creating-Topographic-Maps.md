@@ -23,17 +23,17 @@ Now play with the `Contour Interval` until you find the sweet spot between visib
 
 Duplicate another layer and  rename it "color"  
 
-Now in the layer styling panel, select "Singleband pseudocolor", and in the color ramp select "Create a new Color Ramp"
+Now in the layer styling panel, select `Singleband pseudocolor`, and in `color ramp` select `Create a new Color Ramp` :
 
-![image](https://github.com/user-attachments/assets/ba867db5-9bc0-4bce-8a92-49e2af003a0a)
+![image](https://github.com/user-attachments/assets/0f14ee4c-7775-4310-ad26-5f76a87393f8)
 
-From here you can select any color ramp of your test, i personnaly use the catalog `cpt-city` :  
+From here you can select any color ramp of your taste, i personnaly use the catalog `cpt-city` :  
 
 ![image](https://github.com/user-attachments/assets/e8c5db4c-3a27-4584-a02e-3501da32b96f)
 
 In `cpt-city > topography` i usually use `nrwc`  
 
-![image](https://github.com/user-attachments/assets/d74150fe-324c-4d1a-bc52-fd99baeebcc1)
+![image](https://github.com/user-attachments/assets/bcaddc2b-0d9d-42f7-8bdf-0a27b95af739)
 
 ![image](https://github.com/user-attachments/assets/ca9f834d-b640-4b53-bf77-7557aa4282ff)
 
@@ -41,7 +41,7 @@ In `cpt-city > topography` i usually use `nrwc`
 ## Blending everything 
 
 We now have three layers that we can blend together to make the topographic map of our choice.
-I generally choose to mix all three together by applying a blending mode `overlay`: 
+I generally choose to mix all three together by applying `blending mode` to `overlay`: 
 
 ![image](https://github.com/user-attachments/assets/55281b80-edc5-4690-845a-974b64076395)
 
@@ -49,7 +49,7 @@ Transparency & contrast can be tweeked before exporting at this point.
 
 ## Exporting  
 
-Project > Import/Export > Export Map to Image                 
+`Project` > `Import/Export` > `Export Map to Image` :                
 
 ![image](https://github.com/user-attachments/assets/1b5fd69f-15ab-4702-a725-3aee4ac915d7)
 
