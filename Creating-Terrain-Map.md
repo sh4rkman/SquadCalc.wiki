@@ -70,9 +70,19 @@ Now that minimap & bumpmap have the same size we can add them on top of eachothe
 
 ![image](https://github.com/user-attachments/assets/82b7faa2-5544-4d8b-b8e1-e4924f296334)
 
+
+### Final touch : fixing bridges  
+
+As discussed in the [Deducing Altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#sidenote-on-buildings-bridges-and-heightmaps) section, bridges and buildings are not part of the heightmap, thus it can create bumpmap shadow where these assets are located and can give ugly results.  
+
+If you are perfectionist, you can manually spot and erase it : 
+
+![ezgif-2-f9de7517fb](https://github.com/user-attachments/assets/61a0bac7-6bfe-4579-9470-93089dc95c94)
+
 ***
 
 Voila.
+
 
 
 <p align="center">
