@@ -5,23 +5,27 @@
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude">Deducing Altitude</a>
      ➡️
     <br><br>
+    <img src="https://github.com/user-attachments/assets/54373dd2-2bb0-46d3-b5ad-90dfa71d4d2a">
 </p>
+
 
 # Finding distance
 
 When placing a weapon and a target on the map, squadmaps already know their x:y positions in meters on the map, therefore we can deduce the distance between those two points as follow :
 
-![image](https://github.com/user-attachments/assets/52c61a83-72e6-4a77-82bf-ad56bf47c907)  
-_https://en.wikipedia.org/wiki/Euclidean_distance_
+![image](https://github.com/user-attachments/assets/9ccd0205-a554-48ee-bd98-78d6660722ca)  
+_https://en.wikipedia.org/wiki/Euclidean_distance_ 
 
+$`d = \sqrt{(x_2 − x_1)^2+(y_2 − y_1)^2}`$ 
 
 Suppose we want to find the distance between :
-* Mortar : (x: 400m, y: 800m)
-* Target : (x: 1000m, y: 1000m)
+* P1: Mortar (x: 400m, y: 800m)
+* P2: Target (x: 1000m, y: 1000m)
 
-$`Δx = x2 − x1 = 1000m − 400m = 600m`$   
-$`Δy = x2 − x1 = 1000m − 800m = 200m `$  
-$`d = \sqrt{(600)²+(200)²} = \sqrt{400 000} = 632.46m`$ 
+$`d = \sqrt{(x_2 − x_1)^2+(y_2 − y_1)^2} `$   
+$`d = \sqrt{(1000 - 400)²+(1000 - 800)²} `$   
+$`d = \sqrt{(600)²+(200)²} = \sqrt{400 000} `$  
+$`d ≃ 632.46m`$ 
 
 That target is precisely located 632.5m from the mortar.  
 _(and not 650m like the Squad leader marker you spent the last 2 minutes requesting is telling you.)_
@@ -41,7 +45,9 @@ $`θ=atan2(Δy,Δx)`$
 In the same example seen before, we got :  
 $`θ = atan2(Δy,Δx)`$  
 $`θ = atan2(200, 600)`$  
-$`θ = 0.3218 rad ≃ 18.4°`$
+$`θ ≃ 0.3218 rad `$  
+$`θ ≃ 18.4° `$
+
 
 That's our bearing, halfway done !
 
