@@ -28,7 +28,7 @@ $`d = \sqrt{(600)²+(200)²}  `$
 $`d = \sqrt{400 000} `$  
 $`d ≃ 632.46m`$ 
 
-That target is precisely located 632.5m from the mortar.  
+That target is precisely located **632.5m** from the mortar.  
 _(and not 650m like the Squad leader marker you spent the last 2 minutes requesting is telling you.)_
 
 <br>
