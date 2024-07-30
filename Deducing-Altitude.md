@@ -5,7 +5,9 @@
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation">Deducing Elevation</a>
      ➡️
     <br><br>
+    <img src="https://github.com/user-attachments/assets/3c3d371a-b7cb-4b41-b30d-51c13566cb4c">
 </p>
+
 
 # How SquadCalc Find the Heights of Weapon and Target
 
