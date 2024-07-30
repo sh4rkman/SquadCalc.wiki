@@ -126,18 +126,20 @@ That's our Horizontal dispersion !
 ## Drawing the final ellipse
 
 Now that we know the vertical & Horizontal dispersion, we can finally draw the spread ellipse around the target :  
-Vertical Spread = 30.9m
-Horizontal Spread = 19.9m
+* Vertical Spread = 30.9m  
+* Horizontal Spread = 19.9m
 
 ![image](https://github.com/user-attachments/assets/44bdfbc0-1666-4f57-ac5d-e0de83cc25b4)
 
 
 ## Sidenotes on Spread & how it is tied to distance 
 
-![image](https://github.com/user-attachments/assets/172b2f86-0e46-4e0c-9fb6-608b614ebc19)
-![image](https://github.com/user-attachments/assets/b061cc54-9987-49df-9efb-f5a5cc2e6d06)
-![image](https://github.com/user-attachments/assets/c1bc5084-df1b-4e5c-92c8-23b7a67e5f69)  
-_Spreads comes in all shapes and sizes_
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/172b2f86-0e46-4e0c-9fb6-608b614ebc19" alt="Licence">
+ <img src="https://github.com/user-attachments/assets/b061cc54-9987-49df-9efb-f5a5cc2e6d06" alt="Licence">
+ <img src="https://github.com/user-attachments/assets/c1bc5084-df1b-4e5c-92c8-23b7a67e5f69" alt="Licence">
+ <br>Spreads comes in all shapes and sizes
+</p>
 
 
 
@@ -155,9 +157,11 @@ Vertical on the other hand is very linear : the closer you are to 45°, the less
 
 That means that sometimes shooting at very long range (45°) vertical spread will be null :  
  
-![image](https://github.com/user-attachments/assets/8dcec88f-f9e9-4c8f-9af0-f83ce6bcb035)  
-_At 45.6° shots are falling in a straight line, that's less than 1m vertical spread!_
 
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/8dcec88f-f9e9-4c8f-9af0-f83ce6bcb035" alt="Licence">
+ <br>At 45.6° shots are falling in a straight line, that's less than 1m vertical spread!
+</p>
 
 
 <p align="center">
