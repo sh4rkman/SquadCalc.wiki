@@ -24,7 +24,8 @@ Suppose we want to find the distance between :
 
 $`d = \sqrt{(x_2 − x_1)^2+(y_2 − y_1)^2} `$   
 $`d = \sqrt{(1000 - 400)²+(1000 - 800)²} `$   
-$`d = \sqrt{(600)²+(200)²} = \sqrt{400 000} `$  
+$`d = \sqrt{(600)²+(200)²}  `$  
+$`d = \sqrt{400 000} `$  
 $`d ≃ 632.46m`$ 
 
 That target is precisely located 632.5m from the mortar.  
