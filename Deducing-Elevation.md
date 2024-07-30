@@ -5,8 +5,9 @@
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
      ➡️
     <br><br>
-    <img src="https://github.com/user-attachments/assets/f56576d7-14d7-4949-a0c7-b83032c0523b">
+    <img src="https://github.com/user-attachments/assets/753e7015-d9b0-4df9-9ec6-f8956a6509c0">
 </p>
+
 
 # How SquadCalc find weapon's elevation to hit a target
 
