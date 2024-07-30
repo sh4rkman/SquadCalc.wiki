@@ -14,7 +14,8 @@ Now that we know the distance, and the height difference between weapon and targ
 
 ## Angle θ required to hit coordinate (x, y)
 
-From Wikipedia :  
+From Wikipedia, to hit a target at range x and altitude y when fired from (0,0) and with initial speed v the required angle(s) of launch θ are:   
+
 $`θ = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$
 
 where  : 
@@ -31,7 +32,8 @@ For our previous example, we found that weapon and target are 632.46m from each 
 
 Using the gravity (9.78) and velocity (110m/s) found in the SDK for regular mortars we now have : 
 
-$`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2 + 2 \times 0 \times 110^2)}}{9.78 \times 632.46} )} `$  
+$`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2 + 2 \times 0 \times 110^2)}}{9.78 \times 632.46} )} `$   
+
 $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2})}{9.78 \times 632.46} )} `$  
 
 $`θ ≃ 1.305 rad ≃ 1327 mil`$
@@ -52,9 +54,11 @@ _same initial velocity, two firing solutions._
 
 The wikipedia article isn't clear about it but the formula it gives only results in high angles, when in fact there is two formulas : 
 
-$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
+$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 1.305 rad ≃ 1327 mil ≃ 74.8° `$  
+
 and  
-$`θ_{low} = \arctan{( \dfrac{v^2 - \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} `$  
+
+$`θ_{low} = \arctan{( \dfrac{v^2 - \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 0.2683 rad ≃ 273 mil ≃ 15.3° `$  
 
 
 We now have the ability to calculate firing solution for high angles (regular mortars, m121) but also for weapons with more direct fire (UB32, GRAD).
