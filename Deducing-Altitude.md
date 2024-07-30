@@ -19,11 +19,12 @@ SquadCalc uses Squad SDK's heightmap to figure out the height of the weapon and 
 
 See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract and color heightmaps.
 
-![image](https://github.com/user-attachments/assets/d002f394-71a9-4ab2-98aa-f38c0280e6ca)  
-_raw SDK heightmap_  
+<p align="center">
+    <img src="https://github.com/user-attachments/assets/034232e9-2a4f-4a6e-afd9-2b261b73944a">
+    <img src="https://github.com/user-attachments/assets/d1466fa6-304c-4e1c-a5ce-9a324bbe0931">
+    <br> default SDK heightmap vs squadcalc colored one
+</p>
 
-![image](https://github.com/user-attachments/assets/cb0a2fee-18bc-4686-a702-7c6f0e59ddb6)  
-_SquadCalc colored heightmap_
 
 ## Steps to Determine Height
 
