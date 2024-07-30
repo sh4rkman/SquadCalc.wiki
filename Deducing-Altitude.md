@@ -17,7 +17,7 @@ Now that we found the distance and the angle between weapon and target, we can a
 
 SquadCalc uses Squad SDK's heightmap to figure out the height of the weapon and target positions on a map. The SquadCalc heightmap is a special version colored with a blue-to-red gradient, where the colors show different heights. 
 
-See ["Adding a new map"](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract and color heightmaps.
+See [Adding a new map](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map) for more info on how to extract and color heightmaps.
 
 <p align="center">
     <img src="https://github.com/user-attachments/assets/034232e9-2a4f-4a6e-afd9-2b261b73944a">
