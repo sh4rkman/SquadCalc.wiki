@@ -5,6 +5,7 @@
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
      ➡️
     <br><br>
+    <img src="https://github.com/user-attachments/assets/409714ec-6fe1-43e2-af4b-c03bdb5bb39a">
 </p>
 
 ## How does spash damage work in Squad
@@ -24,9 +25,11 @@ The damage falloff can be calculated using a formula or a curve. Here, let's use
 $`Damage = MaxDamage \times ( \dfrac{EndRadius - Distance}{EndRadius - StartRadius} )^{Falloff} `$ 
 
 Where:
-* Max Damage is the initial damage at 0 distance.
-* Distance is the current distance from the damage source.
-* Falloff is the rate at which damage decreases.  
+* `MaxDamage` is the initial damage at 0 distance.
+* `Distance` is the current distance from the damage source.
+* `Falloff` is the rate at which damage decreases.  
+* `StartRadius` is where the MaxDamage start decreasing
+* `EndRadius` is where the damage stops
 
 Since we're looking for the distance at which we will take X damage, let's turn the formula around :  
 
