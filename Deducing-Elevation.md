@@ -39,7 +39,7 @@ $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2
 
 $`θ = \arctan{( \dfrac{110^2 + \sqrt{ 110^4 - 9.78 \times (9.78 \times 632.46^2})}{9.78 \times 632.46} )} `$  
 
-$`θ ≃ 1.305 rad ≃ 1327 mil`$
+$`θ ≃ 1.305 rad ≃ 1327 mil ≃ 74.8° `$
 
 ***
 
@@ -57,7 +57,7 @@ _same initial velocity, two firing solutions._
 
 The wikipedia article isn't clear about it but the formula it gives only results in high angles, when in fact there is two formulas : 
 
-$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 1.305 rad ≃ 1327 mil ≃ 74.8° `$  
+$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 1.305 rad ≃ 1327 mil C `$  
 
 and  
 
