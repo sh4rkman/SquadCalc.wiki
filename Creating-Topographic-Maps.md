@@ -2,10 +2,10 @@
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Terrain-Map">Creating Terrain Map</a>
     <br><br>
+    <img src="https://github.com/user-attachments/assets/817d8bce-ac3b-45b2-8cf8-2ddfc10cca76">
 </p>
 
-
-Now that we have a nice hillshaded version of the heightmap, let's create a topographic/contours map.
+Now that we have a nice hill shaded version of the heightmap, let's create a topographic/contours map.
 
 
 ## Creating the contours layer
