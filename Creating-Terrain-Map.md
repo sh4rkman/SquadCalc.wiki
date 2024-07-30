@@ -5,13 +5,12 @@
      Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Creating-Topographic-Maps">Creating Topographic Map</a>
      ➡️
     <br><br>
+    <img src="https://github.com/user-attachments/assets/969bf430-a332-4bb0-9fa8-882697d8cdc8">
 </p>
 
 
 
 ## Introduction 
-
-![ezgif-6-9ac3342223](https://github.com/user-attachments/assets/969bf430-a332-4bb0-9fa8-882697d8cdc8)
 
 Squad minimaps are cruelly lacking in visibility and understanding of the terrain.  
 Let's fix that my extracting from the heightmap file a "bumpmap" or "terrainmap" that we will merge into the existing basemap.
