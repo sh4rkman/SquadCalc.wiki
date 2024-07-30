@@ -7,18 +7,24 @@
     <br><br>
 </p>
 
-## Introduction to MOA
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/503c364e-d264-4cc1-89fc-004bcee99dab" alt="Licence">
+ <br>"Stop or I’ll Shoot in Your General Direction"
+</p>
+
+
+## Introduction to Spread
 
 Each weapon has an imprecision, measured in MOA. MOA (Minute of Angle) is a unit of angular measurement used to describe the spread of projectiles in terms of their angular deviation. One MOA is equal to `1/60th` of a degree. Therefore, a weapon with a specification of 60 MOA has the potential to shoot with a deviation of ±1 degree.
 
 Now, we have to understand that the imprecision affect both our bearing and elevation angle : 
 * when aiming straight to a target the shots can deviate left and right from my bearing : that's the horizontal spread
 * when picking the elevation the shots can deviate from top to bottom and fall too short/too long from the target : that's the vertical spread.
+  
+![image](https://github.com/user-attachments/assets/0b9fc11a-9ddc-49ae-bdba-bd5dd71dac89)
+
 
 Both this spreads results in an ellipse arround the target where shots can theoretically fall.
-
-![image](https://github.com/user-attachments/assets/503c364e-d264-4cc1-89fc-004bcee99dab)  
-_"Stop or I’ll Shoot in Your General Direction"_ - UB-32
 
 There is two main parameters that affect the size of the final elipse : MOA and weapon velocity. For a weapon with the same MOA, a higher velocity results in covering more meters with the same angle variation, thus increasing the spread.
 
@@ -123,7 +129,7 @@ Now that we know the vertical & Horizontal dispersion, we can finally draw the s
 Vertical Spread = 30.9m
 Horizontal Spread = 19.9m
 
-![image](https://github.com/user-attachments/assets/92f40bfb-7347-40ab-a323-b13091bae896)
+![image](https://github.com/user-attachments/assets/44bdfbc0-1666-4f57-ac5d-e0de83cc25b4)
 
 
 ## Sidenotes on Spread & how it is tied to distance 
