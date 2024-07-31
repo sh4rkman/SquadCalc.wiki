@@ -23,7 +23,7 @@ Now play with the `Contour Interval` until you find the sweet spot between visib
 
 Duplicate another layer and  rename it "color"  
 
-Now in the layer styling panel, select `Singleband pseudocolor`, and in `color ramp` select `Create a new Color Ramp` :
+Now in the layer styling panel, select `Singleband pseudocolor`, and in `color ramp` select `Create New Color Ramp` :
 
 ![image](https://github.com/user-attachments/assets/0f14ee4c-7775-4310-ad26-5f76a87393f8)
 
