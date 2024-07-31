@@ -103,8 +103,9 @@ We first need to calculate the Path Length of the Trajectory, and again [there's
 $` L =  \frac{v^2}{g} \times (\sin(θ) + \cos^2(θ) \times \tanh^{-1}(\sin(θ) )`$   
 
 Where :
-* `v` is the weapon velocity
-* `θ` the angle of launch
+* `L` is the length of the projectile path (m)
+* `v` is the weapon velocity (m/s)
+* `θ` the angle of launch (rad)
 * `gravity = 9.78`
 
 Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1327mil) elevation we now have : 
