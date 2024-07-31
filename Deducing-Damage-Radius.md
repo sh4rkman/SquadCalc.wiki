@@ -35,7 +35,7 @@ Since we're looking for the distance at which we will take X damage, let's turn 
 
 $`Distance = EndRadius - ( \dfrac{Damage}{MaxDamage}^{\frac{1}{Falloff}} \times (EndRadius - StartRadius)) `$ 
 
-Most of these values are coming from SquadSDK, you can find them in the `/src/data/weapons.js` files.  
+Most of these values are coming from SquadSDK, you can find them in the `/src/data/weapons.js` file.  
 
 
 ## Application : finding the 25 & 100 damage radius
