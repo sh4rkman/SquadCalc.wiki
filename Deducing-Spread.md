@@ -61,7 +61,7 @@ Where :
 * `distance` is how far from the weapon shots will fall _(m)_
 * `v` is the weapon velocity _(m/s)_
 * `θ` the angle we find with the deviation _(rad)_
-* `g` is the gravity (9.78)`
+* `g` is the gravity (9.78)
 
 $` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
 $` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
