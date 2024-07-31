@@ -9,7 +9,6 @@
 </p>
 
 
-# How SquadCalc find weapon's elevation to hit a target
 
 Now that we know the distance, and the height difference between weapon and target, we can jump into [Projectile Motion calculations](https://en.wikipedia.org/wiki/Projectile_motion).  
 Lets focus on the "Angle θ required to hit a (x, y) coordinate".
