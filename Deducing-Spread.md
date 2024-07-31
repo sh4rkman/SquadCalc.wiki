@@ -161,7 +161,7 @@ That means that sometimes shooting at very long range (45°) vertical spread wil
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/8dcec88f-f9e9-4c8f-9af0-f83ce6bcb035" alt="Licence">
- <br>At 45.6° shots are falling in a straight line, that's less than 1m vertical spread!
+ <br>At 45.6° shots are almost spreading in a straight line, that's less than 1m vertical spread!
 </p>
 
 
