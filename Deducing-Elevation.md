@@ -14,6 +14,7 @@ Now that we know the distance, and the height difference between weapon and targ
 Lets focus on the "Angle θ required to hit a (x, y) coordinate".
 
 
+
 ## Deducing Elevation Angle
 
 [From Wikipedia](https://en.wikipedia.org/wiki/Projectile_motion#Angle_%CE%B8_required_to_hit_coordinate_(x,_y)), to hit a target at range x and altitude y when fired from (0,0) and with initial speed v the required angle(s) of launch θ are:   
