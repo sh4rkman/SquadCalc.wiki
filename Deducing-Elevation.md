@@ -59,7 +59,7 @@ _same initial velocity, two firing solutions._
 
 The wikipedia article isn't clear about it but the formula it gives only results in high angles, when in fact there is two formulas : 
 
-$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 1.305 rad ≃ 1327 mil C `$  
+$`θ_{high} = \arctan{( \dfrac{v^2 + \sqrt{ v^4 - g  \times (g  \times x² + 2  \times y  \times v²) }}{g \times x} )} ≃ 1.305 rad ≃ 1327 mil ≃ 74.8° `$  
 
 and  
 
