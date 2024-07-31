@@ -48,8 +48,9 @@ Moreover, each map has a z-scaling value set in squad's SDK, from there we can d
 
 /**
 * Calculate height for a given color and map z-scaling
+* @param{RGB} Color
 */
-getHeight(color, mapZScaling){
+getHeight(color){
     return (255 + color[0] - color[2]) * mapZScaling;
 }
 
