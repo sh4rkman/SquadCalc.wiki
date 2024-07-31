@@ -9,7 +9,7 @@
 </p>
 
 
-# Finding distance
+# Finding Distance
 
 When placing a weapon and a target on the map, squadmaps already know their (x,y) positions in meters on the map, therefore we can deduce the distance between those two points as follow :
 
