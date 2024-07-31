@@ -10,8 +10,6 @@
 
 
 
-## Introduction 
-
 Squad minimaps are cruelly lacking in visibility and understanding of the terrain. Let's fix that my extracting from the heightmap file a "bumpmap" or "terrainmap" that we will merge into the existing basemap.
 
 You'll need to install QGIS for this guide, head over to https://qgis.org/download/ first.
