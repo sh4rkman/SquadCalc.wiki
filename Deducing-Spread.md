@@ -58,9 +58,9 @@ We can reverse the formula previously used to find the angle to reach coordinate
 $` distance = \frac{v^2 \times \sin{(2θ)}} {g}  `$  
 
 Where : 
-* `distance` is how far from the weapon shots will fall
-* `v` is the weapon velocity
-* `θ` the angle we find with the deviation
+* `distance` is how far from the weapon shots will fall _(m)_
+* `v` is the weapon velocity _(m/s)_
+* `θ` the angle we find with the deviation _(rad)_
 * `g` is the gravity (9.78)`
 
 $` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
@@ -103,9 +103,9 @@ We first need to calculate the Path Length of the Trajectory, and again [there's
 $` L =  \frac{v^2}{g} \times (\sin(θ) + \cos^2(θ) \times \tanh^{-1}(\sin(θ) )`$   
 
 Where :
-* `L` is the length of the projectile path (m)
-* `v` is the weapon velocity (m/s)
-* `θ` the angle of launch (rad)
+* `L` is the length of the projectile path _(m)_
+* `v` is the weapon velocity _(m/s)_
+* `θ` the angle of launch _(rad)_
 * `gravity = 9.78`
 
 Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1327mil) elevation we now have : 
