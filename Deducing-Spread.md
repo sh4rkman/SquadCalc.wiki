@@ -33,7 +33,7 @@ There is two main parameters that affect the size of the final elipse : MOA and 
 
 Vertical spread is the easiest to calculate : once we know that we need X elevation to hit a target we can simply ±MOA to that elevation and calculate the top to bottom radius the shots can possibly spread.
 
-![image](https://github.com/user-attachments/assets/c1f3bc16-e364-4b8a-99be-55eeaf9b373d)
+![image](https://github.com/user-attachments/assets/53d41a6a-3a98-4e96-abe2-bf383191b68e)
 
 ### Finding the angles of spread
 
