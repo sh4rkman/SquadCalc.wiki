@@ -33,7 +33,8 @@ There is two main parameters that affect the size of the final elipse : MOA and 
 
 Vertical spread is the easiest to calculate : once we know that we need X elevation to hit a target we can simply ±MOA to that elevation and calculate the top to bottom radius the shots can possibly spread.
 
-![image](https://github.com/user-attachments/assets/53d41a6a-3a98-4e96-abe2-bf383191b68e)
+![image](https://github.com/user-attachments/assets/75e9c230-5e58-4b8a-87ef-6fb6596e8e2e)
+
 
 ### Finding the angles of spread
 
@@ -63,7 +64,7 @@ Where :
 * `θ` the angle we find with the deviation _(rad)_
 * `g` is the gravity (9.78)
 
-$` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1,298) }} {9.78} ≃ 647.04m`$  
+$` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.298) }} {9.78} ≃ 647.04m`$  
 $` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
 $` totalVerticalSpread = 647.04 - 616.09 ≃ 30.9m `$  
 
@@ -119,8 +120,8 @@ To travel the 635m to the target, the projectile will have a path of 1366m !
 Let's return to calculating the length of the arc of horizontal dispersion now :  
 
 $` arclength = 2 \pi \times r \times \frac{θ}{360} `$   
-$` arclength = 2 \pi \times 1365,6 \times \frac{50/60}{360} `$   
-$` arclength ≃ 19,9m `$   
+$` arclength = 2 \pi \times 1365.6 \times \frac{50/60}{360} `$   
+$` arclength ≃ 19.9m `$   
 
 That's our Horizontal dispersion !
 
