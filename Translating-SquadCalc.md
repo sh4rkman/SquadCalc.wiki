@@ -2,6 +2,7 @@
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour">Installation</a>
     <br><br>
+    <img src="https://github.com/user-attachments/assets/dccfb962-7e1d-4538-b3a2-490f817366a9">
 </p>
 
 
