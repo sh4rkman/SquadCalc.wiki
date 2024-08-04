@@ -54,11 +54,12 @@ getHeight(color){
     return (255 + color[0] - color[2]) * mapZScaling;
 }
 
-
 PositionA = RGB(200, 0, 55);
 PositionB = RGB(70, 0, 2);
+
 getHeight(PositionA); // = 36m
 getHeight(PositionB); // = 11m
+
 HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
 ```
 
