@@ -65,7 +65,7 @@ HeightDiff = getHeight(PositionB) - getHeight(PositionA); // = 25m !
 
 ## Sidenote on buildings, bridges and heightmaps  
 
-The Squad (and probably every Unreal Engine games) heightmaps are only a reflection on the terrain. Buildings, bridges and other game assets are not part of it. That means that if you build you weapon on the top of a building (you shouldn't) SquadCalc have no idea that your weapon have some altitude and will think you are on the ground.  
+The Squad (and probably every Unreal Engine games) heightmaps are only a reflection of the terrain. Buildings, bridges and other game assets are not part of it. That means that if you build you weapon on the top of a building (you shouldn't) SquadCalc have no idea that your weapon have some altitude and will think you are on the ground.  
 
 If you still want to place your weapon on a bridge/building (again, you shouldn't) you can tell squadcalc about it and manually add height to it, just click any weapon :  
 
