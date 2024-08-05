@@ -16,6 +16,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
   * [Vertical Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#vertical-spread)  
   * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
 * [Deducing Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius)
+* [Deducing Time of Flight](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Time-Of-Flight)
 
 ### Maps 🗺️
 * [Extracting Map & Heightmap](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
