@@ -11,6 +11,8 @@
 * [Deducing Elevation](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation)
 * [Deducing Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread)
 * [Deducing Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius)
+* [Deducing Time of Flight](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Time-Of-Flight)
+
 
 ## Maps 🗺️
 * [Extracting Map & Heightmap](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map)
