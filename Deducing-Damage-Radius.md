@@ -18,7 +18,7 @@ In summary:
 2. Start Distance: The distance at which the damage begins to decrease.
 3. End Distance: The distance at which the damage reaches its minimum value (often zero).
 
-## Damage Calculation  
+## Formula
 
 The damage falloff can be calculated using a formula or a curve. Here, let's use a simplified exponential falloff formula to understand the concept:
 
@@ -38,7 +38,7 @@ $`Distance = EndRadius - ( \dfrac{Damage}{MaxDamage}^{\frac{1}{Falloff}} \times 
 Most of these values are coming from SquadSDK, you can find them in the `/src/data/weapons.js` file.  
 
 
-## Application : finding the 25 & 100 damage radius
+## Application
 
 Let's try this scary formula with regular mortar :  
 * explosion Damage: 350
