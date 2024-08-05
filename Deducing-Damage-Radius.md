@@ -2,7 +2,7 @@
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Time-Of-Flight">Deducing Time of Flight</a>
      ➡️
     <br><br>
     <img src="https://github.com/user-attachments/assets/409714ec-6fe1-43e2-af4b-c03bdb5bb39a">
@@ -91,7 +91,7 @@ Huge difference : drawing a 2d map, the kill radius is not 10m anymore now that 
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread">Deducing Spread</a>
      &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
+     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Time-Of-Flight">Deducing Time of Flight</a>
      ➡️
 </p>
 
