@@ -7,16 +7,9 @@
 # How It Works 🤔
 ## Calculations 🧮
 * [Deducing Distance & Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing)
-  * [Finding Distance](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance)
-  * [Finding Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-bearing)
 * [Deducing Altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
 * [Deducing Elevation](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation)
-  * [Angle θ required to hit coordinate (x, y)](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#angle-%CE%B8-required-to-hit-coordinate-x-y)
-  * [High / Low angles](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#high--low-angles)
 * [Deducing Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread)
-  * [Introduction to MOA](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#introduction-to-moa)
-  * [Vertical Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#vertical-spread)  
-  * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
 * [Deducing Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius)
 
 ## Maps 🗺️
