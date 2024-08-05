@@ -15,7 +15,7 @@ Now that we know the distance, and the height difference between weapon and targ
 
 
 
-## Deducing Elevation Angle
+## Formula
 
 [From Wikipedia](https://en.wikipedia.org/wiki/Projectile_motion#Angle_%CE%B8_required_to_hit_coordinate_(x,_y)), to hit a target at range x and altitude y when fired from (0,0) and with initial speed v the required angle(s) of launch θ are:   
 
@@ -27,7 +27,7 @@ where  :
 * `x` the distances between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance))  
 * `y` the height difference between weapon and target (previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#steps-to-determine-height))  
 
-### Example
+## Application
 
 For our previous example, we found that weapon and target are 632.46m from each others, let's simplify and say there is no height difference :
 * x = 632.46
