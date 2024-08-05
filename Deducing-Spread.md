@@ -77,16 +77,21 @@ That's it. When shooting at a target located at 632m, shots will spread `+15m` a
 Finding the horizontal spread is a bit tougher than vertical spread.  
 We want to find the arc length where the projectile can fall when aiming at the bearing ±MOA.  
 
-![image](https://github.com/user-attachments/assets/280c082b-1c79-4315-9b3b-5d52011550ab)  
-Red: distance in 2d from weapon to target  
-Green: Same distance ±MOA  
-Black: The vertical dispersion we're trying to calculate
+<p align="center">
+ <img src="https://github.com/user-attachments/assets/280c082b-1c79-4315-9b3b-5d52011550ab" alt="Licence">
+ <br>Red: distance in 2d from weapon to target  
+ <br>Green: Same distance ±MOA  
+ <br>Black: The horizontal dispersion we're trying to calculate
+</p>
 
 ### Deducing the arc
 
 There's a formula that can find the [length of an arc](https://www.wikihow.com/Find-Arc-Length) if you know the radius and the angle :  
 
-$` arclength= 2 \pi \times r \times \frac{θ}{360} `$   
+![image](https://github.com/user-attachments/assets/88a0adb5-9356-46c9-bbaf-2ac3f36c2a83)
+
+
+$` arclength= \frac{θ}{360} \times  2 \pi r `$   
 
 Where : 
 * `r` is the radius (distance between weapon and target)
@@ -119,8 +124,8 @@ To travel the 635m to the target, the projectile will have a path of 1366m !
 
 Let's return to calculating the length of the arc of horizontal dispersion now :  
 
-$` arclength = 2 \pi \times r \times \frac{θ}{360} `$   
-$` arclength = 2 \pi \times 1365.6 \times \frac{50/60}{360} `$   
+$` arclength = \frac{θ}{360} \times 2 \pi r `$   
+$` arclength = \frac{50/60}{360} \times 2 \pi \times 1365.6 `$   
 $` arclength ≃ 19.9m `$   
 
 That's our Horizontal dispersion !
