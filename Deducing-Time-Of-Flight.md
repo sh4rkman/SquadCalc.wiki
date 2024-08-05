@@ -1,9 +1,6 @@
 <p align="center">
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius">Deducing Damage Radius</a>
-     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
-     ➡️
     <br><br>
     <img src="https://github.com/user-attachments/assets/ba539eb2-8d60-43c9-a8b2-e9f702279566">
 </p>
@@ -40,8 +37,5 @@ That's it : our shells will need **21.7s** to travel from weapon to target.
     <br><br>
     ⬅️
      Previous: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius">Deducing Damage Radius</a>
-     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map">Extracting Map & Heightmap</a>
-     ➡️
 </p>
 
