@@ -54,7 +54,7 @@ Save as .wepb
 
 ![image](https://github.com/user-attachments/assets/2ab56f48-4b55-41b4-a222-ff28490fddc0)
 
-# Blending Minimap & Bumpmap together
+## Blending Minimap & Bumpmap together
 
 Now that we have our bumpmap, jump on your favorite photo editor to merge it into the base minimap. I use paint.net here but feel free to use gimp/ps if you prefere.
 
@@ -67,7 +67,7 @@ Now that minimap & bumpmap have the same size we can add them on top of eachothe
 ![image](https://github.com/user-attachments/assets/82b7faa2-5544-4d8b-b8e1-e4924f296334)
 
 
-### Final touch : fixing bridges  
+## Final touch : fixing bridges  
 
 As discussed in the [Deducing Altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#sidenote-on-buildings-bridges-and-heightmaps) section, bridges and buildings are not part of the heightmap, thus it can create bumpmap shadow where these assets are located and can give ugly results.  
 
