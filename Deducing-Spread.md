@@ -68,7 +68,7 @@ $` minVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.298) }} {9.78} ≃ 64
 $` maxVerticalSpread = \frac{110^2 \times \sin{(2 \times 1.312) }} {9.78} ≃ 616.09m `$  
 $` totalVerticalSpread = 647.04 - 616.09 ≃ 30.9m `$  
 
-That's it. When shooting at a target located at 632m, shots will spread `+15m` and `-16m`, resulting in a overall 30.9 meters of vertical spread.
+That's it. When shooting at a target located at 632m, shots will spread `+15m` and `-16m`, resulting in a overall **30.9m** of vertical spread.
 
 ## Horizontal Spread
 
@@ -116,9 +116,9 @@ Where :
 
 Applying our previous example of regular mortars with 110m/s velocity and 1.305rad (1327mil) elevation we now have : 
 
-$` L =  \frac{110^2}{9.78} \times (\sin(1.305) + \cos^2(1.305) \times \tanh^{-1}(\sin(1.305) ) ≃ 1365,6`$   
+$` L =  \frac{110^2}{9.78} \times (\sin(1.305) + \cos^2(1.305) \times \tanh^{-1}(\sin(1.305) ) ≃ 1365.6`$   
 
-To travel the 635m to the target, the projectile will have a path of 1366m !  
+To travel the 635m to the target, the projectile will have a path of **1366m** !  
 
 ### Back to the arc
 
@@ -126,9 +126,9 @@ Let's return to calculating the length of the arc of horizontal dispersion now :
 
 $` arclength = \frac{θ}{360} \times 2 \pi r `$   
 $` arclength = \frac{50/60}{360} \times 2 \pi \times 1365.6 `$   
-$` arclength ≃ 19.9m `$   
+$` arclength ≃ 19.9 `$   
 
-That's our Horizontal dispersion !
+That's our Horizontal dispersion : **19.9m** !
 
 ## Drawing the final ellipse
 
