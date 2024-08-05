@@ -1,4 +1,4 @@
-## Welcome to the SquadCalc wiki!
+# Welcome to the SquadCalc wiki!
 
 Here you can learn how squadcalc works under the hood, and how to contribute.  
 
