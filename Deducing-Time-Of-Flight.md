@@ -8,8 +8,6 @@
     <img src="https://github.com/user-attachments/assets/ba539eb2-8d60-43c9-a8b2-e9f702279566">
 </p>
 
-![image]()
-
 
 It can be interesting to know how many seconds our shots will take to hit the target, let's find out.
 
