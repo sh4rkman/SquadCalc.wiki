@@ -9,12 +9,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
   * [Finding Bearing](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-bearing)
 * [Deducing Altitude](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude)
 * [Deducing Elevation](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation)
-  * [Formula](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#formula)
-  * [High / Low angles](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Elevation#high--low-angles)
 * [Deducing Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread)
-  * [Introduction to MOA](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#introduction-to-moa)
-  * [Vertical Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#vertical-spread)  
-  * [Horizontal Spread](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Spread#horizontal-spread)
 * [Deducing Damage Radius](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Damage-Radius)
 * [Deducing Time of Flight](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Time-Of-Flight)
 
