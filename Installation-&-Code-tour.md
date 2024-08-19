@@ -43,7 +43,7 @@ Most of the active code source is located in the `src` folder, `public` only con
 
 Squadcalc is using Webpack as a code bundler: using `build:prod`, `build:dev` will launch webpack and create a ready-for-production bundle inside a `dist` folder that can be deployed and fed to any web server instance of your own. **Squadcalc doesn't include a web server** : you'll have to use your own nginx/lighthttpd/appache instance. Just point it to the `dist` folder.
 
-The only difference between `build:dev` and `build:prod` is that the final bundle will contain a robot.txt file that respectively disallow/allow indexing. Usefull for preprod/testing environnement like https://dev.squadcalc.app. (see: 
+The only difference between `build:dev` and `build:prod` is that the final bundle will contain a robot.txt file that respectively disallow/allow indexing. Usefull for preprod/testing environnement like https://dev.squadcalc.app.  
 
 ![image](https://github.com/user-attachments/assets/561f7e62-e239-4e0d-b6de-a5c22be40253)
 
