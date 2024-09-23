@@ -108,6 +108,9 @@ The image should now look like this:
 ![image](https://user-images.githubusercontent.com/9431420/90961730-33ee0980-e4ab-11ea-9c40-9640ef09cbf6.png)
 
 ## generate minimap layer tiles
+
+_**(Optional, squadcalc doesn't use tiles anymore)**_
+
 Now that we have the heightmap itself done, we can worry about the actual map layer. For this we have to take the exported minimap, and split it into tiles using a custom GIMP filter.
 
 The filter can be found here: https://gist.github.com/sh4rkman/1f92f95d361c837188a0136cbf84b9b2
