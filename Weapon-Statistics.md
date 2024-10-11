@@ -14,7 +14,7 @@ Returns statistics on all weapons used across different maps.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/stats/weapon`
+* **URL**: `https://squadcalc.app/api/stats/weapons`
 
 ### **Query Parameters Example:**
 ```bash
