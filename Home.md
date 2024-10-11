@@ -19,8 +19,6 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 * [Creating Topographic Map](https://github.com/sh4rkman/SquadCalc/wiki/Creating-Topographic-Maps)
 
 
-***
-
 ## API 📊
 
 * [Weapon Positions](https://github.com/sh4rkman/SquadCalc/wiki/Weapon-Positions)
