@@ -22,8 +22,12 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 
 ## API 📊
 
+* [Health](https://github.com/sh4rkman/SquadCalc/wiki/Health)
 * [Weapon Positions](https://github.com/sh4rkman/SquadCalc/wiki/Weapon-Positions)
 * [Target Positions](https://github.com/sh4rkman/SquadCalc/wiki/Target-Positions)
+* Statistics
+  * [Weapon Usage](https://github.com/sh4rkman/SquadCalc/wiki/Weapon-Statistics)
+  * [Map Usage](https://github.com/sh4rkman/SquadCalc/wiki/Map-Statistics)
 
 
 ## Dev & Contribute 👋🏼
