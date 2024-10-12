@@ -33,7 +33,7 @@ GET https://squadcalc.app/api/get/targets?map=Gorodok
 
 ### **Response:**
 
-Return target lat;lng position on a -255:255 units square plan, with a standart weight. 
+Return targets lat;lng position on a -255:255 units square plan, with a standart weight. 
 
 ```js
 [target.lat, target.lng, weight]
