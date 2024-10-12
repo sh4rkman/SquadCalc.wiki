@@ -1,13 +1,10 @@
 <p align="center">
-    ⬅️
-     Previous: <a href="">TBA</a>
-     &nbsp;&nbsp; &bull; &nbsp;&nbsp;
-     Next: <a href="">TBA</a>
-     ➡️
-    <br>
+ <img src="https://github.com/user-attachments/assets/2a1123c2-1469-4a4e-a003-261845d87ef4" alt="API">
 </p>
 
+# Getting Access
 
+To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), Discord (id:sh4rkm4n).
 
 # GET /api/health
 
