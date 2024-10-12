@@ -4,7 +4,7 @@
 
 # Getting Access
 
-To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), Discord (id:sh4rkm4n).
+To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or Discord (id:sh4rkm4n).
 
 # GET /api/health
 
