@@ -13,21 +13,21 @@
 </p>
 
 
-## GET /api/get/target
+## GET /api/get/targets
 
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/target`
+* **URL**: `https://squadcalc.app/api/get/targets`
 * **Query Parameters**:
   * `map` (_required_): The name of the map (case-insensitive).
   * `weapon` (_optional_): The name of the weapon used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 ### **Query Parameters Example:**
 ```bash
-GET https://squadcalc.app/api/get/target?map=AlBasrah&weapon=Mortar
-GET https://squadcalc.app/api/get/target?map=Gorodok
+GET https://squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
+GET https://squadcalc.app/api/get/targets?map=Gorodok
 ```
 
 
