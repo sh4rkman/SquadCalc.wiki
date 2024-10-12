@@ -2,6 +2,11 @@
  <img src="https://github.com/user-attachments/assets/2a1123c2-1469-4a4e-a003-261845d87ef4" alt="API">
 </p>
 
+
+* [/api/health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apihealth)
+* [/api/get/weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigetweapons)
+* [/api/get/targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigettargets)
+
 # Getting Access
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or Discord (id:sh4rkm4n).
