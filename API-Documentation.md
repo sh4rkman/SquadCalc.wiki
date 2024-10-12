@@ -8,7 +8,7 @@ To get access to the API for your project, please contact me directly on [Github
 
 # GET /api/health
 
-Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
+Retrieve if API in live or not.
 
 ### **Request:**
 * **Method**: `GET`
