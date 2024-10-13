@@ -32,8 +32,6 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
     * [Running in local](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#running-a-development-local-server)
     * [Quick code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#quick-code-tour)
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
-    * [Adding/correcting a Language](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#addingcorrecting-a-language)
-    * [Not into dev ?](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc#not-into-dev-)
 
 
 ## See also 🔍
