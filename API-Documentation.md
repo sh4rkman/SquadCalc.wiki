@@ -2,16 +2,18 @@
  <img src="https://github.com/user-attachments/assets/2a1123c2-1469-4a4e-a003-261845d87ef4" alt="API">
 </p>
 
+* [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
+* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apihealth)
+* [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigetweapons)
+* [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigettargets)
 
-* [/api/health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apihealth)
-* [/api/get/weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigetweapons)
-* [/api/get/targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigettargets)
+# Introduction
 
-# Getting Access
+SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of visually appealing heatmaps.
 
-To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or Discord (id:sh4rkm4n).
+To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
-# GET /api/health
+# Health
 
 Retrieve if API in live or not.
 
@@ -22,11 +24,11 @@ Retrieve if API in live or not.
 
 ### **Response:**
 
-`200 OK` : API is alive  
+`200` : API is alive  
 `4xx/5xx`: API is dead/forbidden
 
 
-# GET /api/get/weapons
+# Weapons
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
@@ -61,7 +63,7 @@ Return weapons lat;lng position on a -255:255 units square plan, with a standart
 ]
 ```
 
-# GET /api/get/targets
+# Targets
 
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
