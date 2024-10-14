@@ -3,9 +3,9 @@
 </p>
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
-* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apihealth)
-* [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigetweapons)
-* [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#get-apigettargets)
+* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
+* [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
+* [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
 
 # Introduction
 
