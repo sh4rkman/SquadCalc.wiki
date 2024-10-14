@@ -39,7 +39,7 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
   * `map` (_required_): The name of the map (case-insensitive).
   * `weapon` (_optional_): The name of the weapon (case-insensitive). If omitted, data for all weapons is returned.
 
-### **Query Parameters Example:**
+Query Parameters Example:
 ```bash
 GET https://squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
 GET https://squadcalc.app/api/get/weapons?map=Gorodok
@@ -47,13 +47,13 @@ GET https://squadcalc.app/api/get/weapons?map=Gorodok
 
 ### **Response:**
 
-Return weapons lat;lng position on a -255:255 units square plan, with a standart weight. 
+Return weapons lat;lng position on a -255:255 units square plan, with a standard weight. 
 
 ```js
 [weapon.lat, weapon.lng, weight]
 ```
 
-### **Response example:**
+Response example:
 
 ```json
 [
@@ -74,7 +74,7 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
   * `map` (_required_): The name of the map (case-insensitive).
   * `weapon` (_optional_): The name of the weapon used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
-### **Query Parameters Example:**
+Query Parameters Example:
 ```bash
 GET https://squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
 GET https://squadcalc.app/api/get/targets?map=Gorodok
@@ -89,7 +89,7 @@ Return targets lat;lng position on a -255:255 units square plan, with a standart
 [target.lat, target.lng, weight]
 ```
 
-### **Response example:**
+Response example:
 
 ```json
 [
