@@ -9,7 +9,7 @@
 
 <p align="center">
  <img src="https://github.com/user-attachments/assets/503c364e-d264-4cc1-89fc-004bcee99dab" alt="Licence">
- <br>"Stop or I’ll Shoot in Your General Direction"
+ <br><i>"Stop or I’ll Shoot in Your General Direction"</i>
 </p>
 
 
@@ -145,7 +145,7 @@ Now that we know the vertical & Horizontal dispersion, we can finally draw the s
  <img src="https://github.com/user-attachments/assets/172b2f86-0e46-4e0c-9fb6-608b614ebc19" alt="Licence">
  <img src="https://github.com/user-attachments/assets/b061cc54-9987-49df-9efb-f5a5cc2e6d06" alt="Licence">
  <img src="https://github.com/user-attachments/assets/c1bc5084-df1b-4e5c-92c8-23b7a67e5f69" alt="Licence">
- <br>Spreads comes in all shapes and sizes
+ <br><i>Spreads comes in all shapes and sizes</i>
 </p>
 
 
