@@ -103,7 +103,7 @@ Response example:
 
 ## Maps
 
-Retrieve statistics about map usage in squadcalc : how many weapons have been placed on each map and the percentage it represents on every weapons currently collected in database.
+Retrieve statistics about map usage in squadcalc : for each map how many weapons have been placed and the percentage it represents on every weapons currently collected in database.
 
 ### **Request:**
 * **Method**: `GET`
@@ -126,4 +126,32 @@ Retrieve statistics about map usage in squadcalc : how many weapons have been pl
       "percentage": "2.78"
     },
     // other maps..
+```
+
+## Weapons
+
+Retrieve statistics about weapons usage in squadcalc : for each weapon how many times it has been placed and the percentage it represents on every weapons currently collected in database.
+
+### **Request:**
+* **Method**: `GET`
+* **URL**: `https://squadcalc.app/api/stats/weapons`
+
+### **Response:**
+
+```json
+{
+  "totalEntries": 341479,
+  "weaponStats": [
+    {
+      "weapon": "bm-21grad",
+      "count": 85662,
+      "percentage": "25.09"
+    },
+    {
+      "weapon": "hellcannon",
+      "count": 11892,
+      "percentage": "3.48"
+    },
+    // other weapons..
+}
 ```
