@@ -6,7 +6,7 @@
 * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
 * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
 * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
-* [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
+* [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
 
 
 # Introduction
