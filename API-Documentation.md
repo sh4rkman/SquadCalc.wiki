@@ -29,7 +29,7 @@ Retrieve if API in live or not.
 `4xx/5xx`: API is dead/forbidden
 
 
-# Weapons 🔪
+# Weapons 🏹 
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
