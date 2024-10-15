@@ -127,7 +127,7 @@ Retrieve statistics about map usage in squadcalc : for each map how many weapons
       "itemCount": 9486,
       "percentage": "2.78"
     },
-    // other maps..
+    other maps..
 ```
 
 ## Weapons
@@ -154,6 +154,6 @@ Retrieve statistics about weapons usage in squadcalc : for each weapon how many 
       "count": 11892,
       "percentage": "3.48"
     },
-    // other weapons..
+    other weapons..
 }
 ```
