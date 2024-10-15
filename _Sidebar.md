@@ -21,7 +21,7 @@
 
 ***
 
-## API 📊
+## API 🛠️
 
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 
