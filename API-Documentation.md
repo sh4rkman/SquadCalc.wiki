@@ -155,5 +155,4 @@ Retrieve statistics about weapons usage in squadcalc : for each weapon how many 
       "percentage": "3.48"
     },
     other weapons..
-}
 ```
