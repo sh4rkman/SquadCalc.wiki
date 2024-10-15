@@ -98,3 +98,32 @@ Response example:
     [-30.21, 220.10, 0.35]
 ]
 ```
+
+# Stats
+
+## Maps
+
+Retrieve statistics about map usage in squadcalc : how many weapons have been placed on each map and the percentage it represents on every weapons currently collected in database.
+
+### **Request:**
+* **Method**: `GET`
+* **URL**: `https://squadcalc.app/api/stats/maps`
+
+### **Response:**
+
+```json
+{
+  "totalItems": 341288,
+  "mapStats": [
+    {
+      "map": "albasrah",
+      "itemCount": 31420,
+      "percentage": "9.21"
+    },
+    {
+      "map": "anvil",
+      "itemCount": 9486,
+      "percentage": "2.78"
+    },
+    // other maps..
+```
