@@ -8,14 +8,13 @@
 * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
 * [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
 
-
 # Introduction
 
 SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of visually appealing heatmaps.
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
-# Health
+# Health 🫀
 
 Retrieve if API in live or not.
 
@@ -30,7 +29,7 @@ Retrieve if API in live or not.
 `4xx/5xx`: API is dead/forbidden
 
 
-# Weapons
+# Weapons 🔪
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
@@ -65,8 +64,8 @@ Response example:
 ]
 ```
 
-# Targets
-
+# Targets 🎯
+ 
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
 ### **Request:**
@@ -101,7 +100,7 @@ Response example:
 ]
 ```
 
-# Stats
+# Stats 📊
 
 ## Maps
 
