@@ -20,7 +20,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 
 ***
 
-## API 📊
+## API 🛠️
 
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 
