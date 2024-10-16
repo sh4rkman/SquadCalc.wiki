@@ -10,7 +10,7 @@
 
 # Introduction
 
-SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of visually appealing heatmaps.
+SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of heatmaps.
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
