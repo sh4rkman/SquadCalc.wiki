@@ -9,6 +9,7 @@
 * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
 * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
 * [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
+* [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 # Introduction 👋🏼
 
@@ -46,8 +47,8 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
 * **Method**: `GET`
 * **URL**: `https://squadcalc.app/api/get/weapons`
 * **Query Parameters**:
-  * `map` (_required_): The name of the map (case-insensitive).
-  * `weapon` (_optional_): The name of the weapon (case-insensitive). If omitted, data for all weapons is returned.
+  * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
+  * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
@@ -81,8 +82,8 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
 * **Method**: `GET`
 * **URL**: `https://squadcalc.app/api/get/targets`
 * **Query Parameters**:
-  * `map` (_required_): The name of the map (case-insensitive).
-  * `weapon` (_optional_): The name of the weapon used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
+  * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
+  * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
