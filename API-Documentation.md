@@ -164,3 +164,21 @@ Retrieve statistics about weapons usage in squadcalc : for each weapon how many 
     },
     other weapons..
 ```
+
+
+# Query Parameters
+
+When calling the API, the following names are to be used to fill queries:
+
+#### Map Names:
+
+`AlBasrah`, `Anvil`, `Belaya`, `BlackCoast`, `Chora`, `Fallujah`, `FoolsRoad`,  
+`GooseBay`, `Gorodok`, `Jensen`, `Harju`, `Kamdesh`, `Kohat`, `Kokan`,  
+`Lashkar`, `Logar`, `Manicouagan`, `Mestia`, `Mutaha`, `Narva`, `Narva_f`,  
+`Pacific`, `Sanxian`, `Skorpo`, `Sumari`, `Tallil`, `Yehorivka`
+
+
+#### Weapon Types:
+
+`Mortar`, `UB-32`, `HellCannon`, `Tech.Mortar`, `Tech.UB-32`,  
+`BM-21Grad`, `M1064M121`, `Mk19`
