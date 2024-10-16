@@ -5,7 +5,7 @@
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
   * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
   * [API for developpement](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-developpement)
-* [health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
+* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
 * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
 * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
 * [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
