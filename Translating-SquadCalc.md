@@ -6,10 +6,9 @@
 </p>
 
 
-Thank you for your interest in contributing to SquadCalc! You can help by adding support for new languages or by correcting existing translations. Here’s how you can get involved:
+Thank you for your interest in contributing to SquadCalc! You can help by adding support for new languages or by correcting existing translations. Here’s how you can get involved.
 
 
-***
 
 
 # Adding/correcting a Language
