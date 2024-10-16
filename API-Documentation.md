@@ -3,12 +3,14 @@
 </p>
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
-* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
+  * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
+  * [API for developpement](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-developpement)
+* [health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
 * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
 * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
 * [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
 
-# Introduction
+# Introduction 👋🏼
 
 SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of heatmaps.
 
