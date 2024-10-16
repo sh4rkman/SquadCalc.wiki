@@ -31,15 +31,33 @@ npm run build
 ```
 
 
-## Quick code tour
+## Configuration
 
-### Structure
+When forking this project, you will need to configure a `.env` file to define specific environment variables.
+The `.env` file need to placed at the root of the project.
 
-Most of the active code source is located in the `src` folder, `public` only contains .webp map file and translations.
 
-![image](https://github.com/user-attachments/assets/2dc3815f-86ac-4729-92dd-34bfe727afad)
+Example `.env` file for production use :
 
-### Bundler
+```bash
+# Base URL for the API the application communicates with.
+# Disable or leave empty if you don't want to use API features (publishing markers & heatmaps)
+# Note that official API access need to be obtained first, see : https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation
+#API_URL=https://beta.squadcalc.app/api
+API_URL=https://squadcalc.app/api
+
+# Enable or disable WebSocket functionality for SquadMortarOverlay
+# If set to 'true' SquadCalc will try to open a socket with any running local instance of squadmortaroverlay.exe
+# see https://github.com/Devil4ngle/SquadMortarOverlay
+WEBSOCKET=true
+
+# Enable or disable search engine indexing
+# If set to 'true' a robots.txt with allow all will be created
+# If set to 'false' a robots.txt with disallow all will be created
+INDEX=true
+```
+
+## Bundler & WebServer
 
 Squadcalc is using Webpack as a code bundler: using `build` will launch webpack and create a ready-for-production bundle inside a `dist` folder that can be deployed and fed to any web server instance of your own. **Squadcalc doesn't include a web server** : you'll have to use your own nginx/lighthttpd/appache instance. Just point it to the `dist` folder.
 
