@@ -14,7 +14,7 @@ cd SquadCalc
 npm ci
 ```
 
-## Running in local
+## NPM scripts
 
 ### Running a development server
 
