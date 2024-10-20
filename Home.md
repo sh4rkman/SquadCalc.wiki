@@ -1,4 +1,4 @@
-# Welcome to the SquadCalc wiki!
+# 👋🏼 Welcome to the SquadCalc wiki ! 
 
 Here you can learn how squadcalc works under the hood, and how to contribute.  
 
@@ -25,7 +25,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 
 
-## Dev & Contribute 👋🏼
+## Dev & Contribute 💻
 
 * [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
     * [Clone](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#clone-and-install)
