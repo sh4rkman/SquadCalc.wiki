@@ -59,7 +59,9 @@ INDEX=true
 
 ## Bundler & WebServer
 
-Squadcalc is using Webpack as a code bundler: using `build` will launch webpack and create a ready-for-production bundle inside a `dist` folder that can be deployed and fed to any web server instance of your own. **Squadcalc doesn't include a web server** : you'll have to use your own nginx/lighthttpd/appache instance. Just point it to the `dist` folder.
+Squadcalc is using Webpack as a code bundler: using `npm run build` will launch webpack and create a ready-for-production bundle inside a `dist` folder that can be deployed and fed to any web server instance of your own.
+
+**Squadcalc doesn't include a web server** : you'll have to use your own nginx/lighthttpd/appache instance. Just point it to the `dist` folder.
 
 
 <p align="center">
