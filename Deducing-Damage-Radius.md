@@ -49,13 +49,14 @@ Let's try this scary formula with regular mortar :
 We want to find the distance from impact where the enemy will take 100hp (aka the killzone) :  
   
 $`100damageDistance = 40 - ( \dfrac{100}{350}^{\frac{1}{7}} \times 40) `$   
-$`100damageDistance  = 6.55m `$  
+$`100damageDistance ≃ 6.55m `$  
 
 The mortar will deal 100 damage to anyone in a 6,55 meter radius from the impact !  
+
 We can do the same for let's say 25 damage : 
 
 $`25damageDistance = 40 - ( \dfrac{25}{350}^{\frac{1}{7}} \times 40) `$   
-$`25damageDistance = 12.6m `$  
+$`25damageDistance ≃ 12.6m `$  
 
 ## Nitpicking even further : explosion height  
 
@@ -65,22 +66,21 @@ That means that now that we know the radius of the explosion that will remove 10
 
 ![image](https://github.com/user-attachments/assets/507e022a-2115-4c11-8963-3f927c9d5f68)
 
-Drawing the problem, we see a classic square triangle where we know two sides, [Pythagoras help](https://en.wikipedia.org/wiki/Pythagorean_theorem) ! 
+Drawing the problem, we see a classic square triangle where we know two sides, [Pythagoras help us](https://en.wikipedia.org/wiki/Pythagorean_theorem) ! 
 
 $` c^2= a^2 + b^2 `$   
 $` b = \sqrt{-a^2 + c^2} `$   
 
+***
+
 Lets switch to the M121 airburst rounds for a practical example : they have a 10m kill radius but they also explode at 10m altitude :  
-$`a = 10m - character size `$  
-$`a = 10m - 1.8m `$  
-$`a = 8.2m `$  
+$`a = explosionHeight - character size`$  
+$`a = 10m - 1.8m = 8.2m `$  
 
 $`c = 100damageRadius = 10m `$
 
-***
-
 $` b = \sqrt{-(8.2^2) + 10^2} `$   
-$` b =  5.72m `$  
+$` b ≃  5.72m `$  
 
 Huge difference : drawing a 2d map, the kill radius is not 10m anymore now that we take explosion height into account, but 5.7m. For the other rounds the difference is less noticable because they explode closer to the ground but by implementing this quick formula we're now **very** precise and ingame accurate.
 
