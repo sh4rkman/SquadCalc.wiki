@@ -124,15 +124,29 @@ Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given ma
 
 Query Parameters Example:
 ```bash
-GET https://squadcalc.app/api/get/layers?map=Gorodok
+GET https://squadcalc.app/api/get/layers?map=AlBasrah
 ```
 ### **Response:**
 
 ```json
-{
-  "rawName": 341288,
-  "niceName":
-}
+[
+  {
+    "rawName": "AlBasrah_RAAS_v1",
+    "shortName": "RAAS v1"
+  },
+  {
+    "rawName": "AlBasrah_Invasion_v1",
+    "shortName": "Invasion v1"
+  },
+  {
+    "rawName": "AlBasrah_Invasion_v2",
+    "shortName": "Invasion v2"
+  },
+  {
+    "rawName": "AlBasrah_AAS_v1",
+    "shortName": "AAS v1"
+  }
+]
 ```
 
 ## Specific layer data
