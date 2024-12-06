@@ -30,7 +30,7 @@ Retrieve if API in live or not.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/health`
+* **URL**: `https://beta.squadcalc.app/api/health`
 
 
 ### **Response:**
@@ -45,15 +45,15 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/weapons`
+* **URL**: `https://beta.squadcalc.app/api/get/weapons`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
-GET https://squadcalc.app/api/get/weapons?map=Gorodok
+GET https://beta.squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/get/weapons?map=Gorodok
 ```
 
 ### **Response:**
@@ -80,15 +80,15 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/targets`
+* **URL**: `https://beta.squadcalc.app/api/get/targets`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
-GET https://squadcalc.app/api/get/targets?map=Gorodok
+GET https://beta.squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/get/targets?map=Gorodok
 ```
 
 
@@ -110,7 +110,7 @@ Response example:
 ]
 ```
 
-# Layers 🚩(WIP)
+# Layers 🚩
 
 ## List of layers
 
@@ -118,13 +118,13 @@ Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given ma
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/layers&map=MAP_NAME`
+* **URL**: `https://beta.squadcalc.app/api/get/layers&map=MAP_NAME`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
 
 Query Parameters Example:
 ```bash
-GET https://squadcalc.app/api/get/layers?map=AlBasrah
+GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 ```
 ### **Response:**
 
@@ -149,31 +149,40 @@ GET https://squadcalc.app/api/get/layers?map=AlBasrah
 ]
 ```
 
-## Specific layer data
+## Layer Data
 
-Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given map.
+Retrieve a layer assets, capture points, boundaries, ...
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/layer&layer=LAYER_NAME`
+* **URL**: `https://beta.squadcalc.app/api/get/layer&name=LAYER_NAME`
 * **Query Parameters**:
   * `layer` (_required_): The name of a layer returned by `/api/get/layers`
 
 Query Parameters Example:
 ```bash
-GET https://squadcalc.app/api/get/layer?layer=Gorodok_AAS_v1
+GET https://beta.squadcalc.app/api/get/layer?name=Gorodok_AAS_v1
 ```
 
 ### **Response:**
 
 ```json
 {
-  "rawName": 341288,
-  "niceName":
+
+  "assets": […],
+  "deployables": […],
+  "helipads": […],
+  "capturePoints": […],
+  "gamemode": "AAS",
+  "layerVersion": "v1",
+  "mapAssets" : […],
+  "mapId": "Gorodok",
+  "mapName": "Gorodok",
+  "mapTextureCorners": […],
+  "objectives": […],
+  "rawName": "Gorodok_AAS_v1"
 }
 ```
-
-
 
 # Query Parameters
 
