@@ -5,10 +5,13 @@
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
   * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
   * [API for developpement](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-developpement)
-* [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
-* [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
-* [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
-* [Stats](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#stats)
+* [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction):
+  * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
+  * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
+  * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
+  * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers-)
+    * [List of layers for a given map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
+    * [Layer data](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 # Introduction 👋🏼
@@ -23,8 +26,9 @@ To get access to the API for your project, please contact me directly on [Github
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
 
+# Routes
 
-# Health 🫀
+## Health 🫀
 
 Retrieve if API in live or not.
 
@@ -39,7 +43,7 @@ Retrieve if API in live or not.
 `4xx/5xx`: API is dead/forbidden
 
 
-# Weapons 🏹 
+## Weapons 🏹 
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
@@ -74,7 +78,7 @@ Response example:
 ]
 ```
 
-# Targets 🎯
+## Targets 🎯
  
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
@@ -110,9 +114,9 @@ Response example:
 ]
 ```
 
-# Layers 🚩
+## Layers 🚩
 
-## List of layers for a given map
+### List of layers for a given map
 
 Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given map.
 
@@ -149,7 +153,7 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 ]
 ```
 
-## Layer Data
+### Layer Data
 
 Retrieve a layer assets, capture points, boundaries and other data for a given layer name.
 
