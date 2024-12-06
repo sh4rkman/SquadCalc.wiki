@@ -112,7 +112,7 @@ Response example:
 
 # Layers 🚩
 
-## List of layers
+## List of layers for a given map
 
 Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given map.
 
@@ -151,7 +151,7 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 
 ## Layer Data
 
-Retrieve a layer assets, capture points, boundaries, ...
+Retrieve a layer assets, capture points, boundaries and other data for a given layer name.
 
 ### **Request:**
 * **Method**: `GET`
