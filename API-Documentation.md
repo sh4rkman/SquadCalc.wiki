@@ -7,9 +7,9 @@
   * [API for developpement](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-developpement)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
   * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
-  * [Markers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
-    * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons)
-    * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets)
+  * [Markers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#markers-)
+    * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons-)
+    * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers-)
     * [List of layers for a given map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
     * [Layer data](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
@@ -46,7 +46,7 @@ Retrieve if API in live or not.
 
 ## Markers 📍 
 
-## Weapons 🏹 
+### Weapons 🏹 
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
@@ -81,7 +81,7 @@ Response example:
 ]
 ```
 
-## Targets 🎯
+### Targets 🎯
  
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
