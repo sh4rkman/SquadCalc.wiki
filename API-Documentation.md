@@ -31,7 +31,7 @@ A "beta" API is available for testing needs, without any access restriction at h
 
 ## Health 🫀
 
-Retrieve if API in live or not.
+Retrieve if API is live or not.
 
 ### **Request:**
 * **Method**: `GET`
