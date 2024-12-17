@@ -168,7 +168,7 @@ Retrieve a layer assets, capture points, boundaries and other data for a given l
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/layer?name=Gorodok_AAS_v1
+GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 ```
 
 ### **Response:**
