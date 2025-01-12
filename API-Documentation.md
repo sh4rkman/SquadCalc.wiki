@@ -4,7 +4,7 @@
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
   * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
-  * [API for developpement](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-developpement)
+  * [API for development](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-development)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
   * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
   * [Markers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#markers-)
@@ -23,7 +23,7 @@ SquadCalc collects and aggregates data from players through the official website
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
-### API for developpement 
+### API for development
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
 
