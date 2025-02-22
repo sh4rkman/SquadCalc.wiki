@@ -160,7 +160,7 @@ As we saw previously, the horizontal spread is tied to the length of the project
 
 ### Vertical Spread
 
-Vertical on the other hand is very linear : the closer you are to 45°, the less vertical spread your shots will have. At high range, the ratio degree-distance covered because very small, considerably reducing the effect of spread. (a 20mil deviation is less than one meter when shooting at max range, when it can represent 10m at close range!)  
+Vertical on the other hand is very linear : the closer you are to 45°, the less vertical spread your shots will have. At high range, the ratio degree-distance covered become very small, considerably reducing the effect of spread. (a 20mil deviation is less than one meter when shooting at max range, when it can represent 10m at close range!)  
 
 That means that sometimes shooting at very long range (45°) vertical spread will be null :  
  
