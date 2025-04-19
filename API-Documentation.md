@@ -30,6 +30,7 @@ A "beta" API is available for testing needs, without any access restriction at h
 The Beta API is not to be used for production because of it's restriction : 
 * Only the first few maps have layer available
 * Sessions are restricted to 2 maximum users
+* Heatmaps are either incomplete or not updated
 
 # Routes
 
