@@ -198,6 +198,29 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 }
 ```
 
+## Faction Data 🚙 (WIP)
+
+### Data of a specific Faction
+
+Retrieve the list of available vehicles, their respawn time, delay and more for a given faction.
+
+### **Request:**
+* **Method**: `GET`
+* **URL**: `https://beta.squadcalc.app/api/get/faction&name=FACTION_NAME`
+* **Query Parameters**:
+  * `name` (_required_): The Faction complete name (case-insensitive), e.g. INS_LO_Motorized
+
+Query Parameters Example:
+```bash
+GET https://beta.squadcalc.app/api/get/faction?name=INS_LO_Motorized
+```
+### **Response:**
+
+```json
+[
+]
+```
+
 # Query Parameters
 
 When calling the API, the following names are to be used to fill queries:
