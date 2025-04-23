@@ -52,9 +52,7 @@ Retrieve if API is live or not.
 `4xx/5xx`: API is dead/forbidden
 
 
-## Markers 📍 
-
-### Weapons 🏹 
+## Weapons 🏹 
 
 Retrieve weapon placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all weapons on the specified map is returned.  
 
@@ -89,7 +87,7 @@ Response example:
 ]
 ```
 
-### Targets 🎯
+## Targets 🎯
  
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
 
@@ -125,9 +123,7 @@ Response example:
 ]
 ```
 
-## Layers 🚩
-
-### List of layers for a given map
+## Layers
 
 Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given map.
 
@@ -164,9 +160,7 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 ]
 ```
 
-***
-
-### Layer Data
+## Layer
 
 Retrieve a layer assets, capture points, boundaries and other data for a given layer name.
 
@@ -211,8 +205,6 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 ```
 
 ## Faction Data 🚙 (WIP)
-
-### Data of a specific Faction
 
 Retrieve the list of available vehicles, their respawn time, delay and more for a given faction.
 
