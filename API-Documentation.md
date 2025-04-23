@@ -14,16 +14,19 @@
   * [Faction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#faction-data--wip)
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
+<br><br>
 # Introduction 👋🏼
 
 SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics or for the creation of heatmaps.
 
 This API also expose some game Data extracted from the SDK as layers and factions.
 
+<br><br>
 # Getting Access
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
+<br><br>
 # API for development
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
@@ -33,7 +36,10 @@ The Beta API is not to be used for production because of it's restriction :
 * Sessions are restricted to 2 maximum users
 * Heatmaps are either incomplete or full of fake data
 
+<br><br>
 # Routes
+
+<br>
 
 ## Health 🫀
 
@@ -49,6 +55,7 @@ Retrieve if API is live or not.
 `200` : API is alive  
 `4xx/5xx`: API is dead/forbidden
 
+<br>
 
 ## Weapons 🏹 
 
@@ -85,6 +92,8 @@ Response example:
 ]
 ```
 
+<br>
+
 ## Targets 🎯
  
 Retrieve target placement data for a specific map. If a weapon is provided, the data is filtered by weapon. If no weapon is specified, data for all targets on the specified map is returned.  
@@ -120,6 +129,7 @@ Response example:
     [-30.21, 220.10, 0.35]
 ]
 ```
+<br>
 
 ## Layers
 
@@ -157,6 +167,8 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
   }
 ]
 ```
+
+<br>
 
 ## Layer
 
@@ -201,6 +213,8 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
   "rawName": "Gorodok_AAS_v1"
 }
 ```
+
+<br>
 
 ## Faction Data 🚙 (WIP)
 
