@@ -13,6 +13,7 @@
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers-)
     * [List of layers for a given map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
     * [Layer data](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#list-of-layers-for-a-given-map)
+  * [Faction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#faction-data--wip)
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 # Introduction 👋🏼
@@ -163,6 +164,8 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 ]
 ```
 
+***
+
 ### Layer Data
 
 Retrieve a layer assets, capture points, boundaries and other data for a given layer name.
@@ -183,13 +186,21 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 ```json
 {
 
-  "assets": […],
-  "deployables": […],
-  "helipads": […],
-  "capturePoints": […],
+  "assets": [
+    "deployables": […],
+    "helipads": […],
+  ],
+  "capturePoints": [
+    "hexs": […],
+    "lanes": […],
+    "points": […],
+    "type": "RAASLane Graph",
+  ],
   "gamemode": "AAS",
   "layerVersion": "v1",
-  "mapAssets" : […],
+  "mapAssets" : [
+    "protectionZones": […],
+  ],
   "mapId": "Gorodok",
   "mapName": "Gorodok",
   "mapTextureCorners": […],
