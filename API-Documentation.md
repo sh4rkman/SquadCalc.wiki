@@ -3,8 +3,8 @@
 </p>
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
-  * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
-  * [API for development](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-development)
+* [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
+* [API for development](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-development)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
   * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
   * [Markers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#markers-)
@@ -17,20 +17,22 @@
 
 # Introduction 👋🏼
 
-SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics, such as which maps are played more often and which weapons are popular. Additionally, it allows for the creation of heatmaps.
+SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics or for the creation of heatmaps.
 
-### Getting Access
+This API also expose some game Data extracted from the SDK as layers and factions.
+
+# Getting Access
 
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
-### API for development
+# API for development
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
 
 The Beta API is not to be used for production because of it's restriction : 
-* Only the first few maps have layer available
+* Only a few maps have layers available
 * Sessions are restricted to 2 maximum users
-* Heatmaps are either incomplete or not updated
+* Heatmaps are either incomplete or full of fake data
 
 # Routes
 
