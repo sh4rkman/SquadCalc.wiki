@@ -185,26 +185,27 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 
 ```json
 {
-
   "assets": [
-    "deployables": […],
-    "helipads": […],
+    "deployables": [],
+    "helipads": [],
   ],
   "capturePoints": [
-    "hexs": […],
-    "lanes": […],
-    "points": […],
+    "clusters": [],  
+    "destructionObject": [], // Destruction
+    "hexs": [], // Territory Control
+    "lanes": [], // RAAS
+    "points": [], // AAS
     "type": "RAASLane Graph",
   ],
-  "gamemode": "AAS",
+  "gamemode": "RAAS",
   "layerVersion": "v1",
   "mapAssets" : [
-    "protectionZones": […],
+    "protectionZones": [],
   ],
   "mapId": "Gorodok",
   "mapName": "Gorodok",
-  "mapTextureCorners": […],
-  "objectives": […],
+  "mapTextureCorners": [],
+  "objectives": [],
   "rawName": "Gorodok_AAS_v1"
 }
 ```
