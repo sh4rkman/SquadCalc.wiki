@@ -236,7 +236,7 @@ GET https://beta.squadcalc.app/api/get/faction?name=INS_LO_Motorized
 [
 ]
 ```
-
+<br><br>
 # Query Parameters
 
 When calling the API, the following names are to be used to fill queries:
