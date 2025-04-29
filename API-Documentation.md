@@ -210,7 +210,16 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
   "mapName": "Gorodok",
   "mapTextureCorners": [],
   "objectives": [],
-  "rawName": "Gorodok_AAS_v1"
+  "rawName": "Gorodok_AAS_v1",
+  "teamConfigs" : [
+    "factions": [],
+    "team1": [],
+    "team2": [],
+  ],
+  "factions" : [
+    "team1factions": [],
+    "team2factions": [],
+  ],
 }
 ```
 
