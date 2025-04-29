@@ -55,6 +55,11 @@ WEBSOCKET=true
 # If set to 'true' a robots.txt with allow all will be created
 # If set to 'false' a robots.txt with disallow all will be created
 INDEX=true
+
+# Enable or disable Factions/Vehicles functions
+# If set to 'true' no faction will be displayed after selecting a layer
+# Default to false
+DISABLE_FACTIONS=false
 ```
 
 ## Bundler & WebServer
