@@ -11,7 +11,6 @@
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
   * [Layer](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layer)
-  * [Faction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#faction-data--wip)
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 <br><br>
@@ -172,7 +171,7 @@ GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 
 ## Layer
 
-Retrieve a layer assets, capture points, boundaries and other data for a given layer name.
+Retrieve a layer assets, capture points, factions, units, boundaries, borders, and other data for a given layer name.
 
 ### **Request:**
 * **Method**: `GET`
@@ -224,28 +223,6 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
 }
 ```
 
-<br>
-
-## Faction Data 🚙 (WIP)
-
-Retrieve the list of available vehicles, their respawn time, delay and more for a given faction.
-
-### **Request:**
-* **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/faction&name=FACTION_NAME`
-* **Query Parameters**:
-  * `name` (_required_): The Faction complete name (case-insensitive), e.g. INS_LO_Motorized
-
-Query Parameters Example:
-```bash
-GET https://beta.squadcalc.app/api/get/faction?name=INS_LO_Motorized
-```
-### **Response:**
-
-```json
-[
-]
-```
 <br><br>
 # Query Parameters
 
