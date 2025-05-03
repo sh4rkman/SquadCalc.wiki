@@ -193,6 +193,7 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
     "deployables": [],
     "helipads": [],
   ],
+  "border": [], // Playable Aera
   "capturePoints": [
     "clusters": [],  
     "destructionObject": [], // Destruction
@@ -200,6 +201,10 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
     "lanes": [], // RAAS
     "points": [], // AAS
     "type": "RAASLane Graph",
+  ],
+  "factions" : [
+    "team1factions": [],
+    "team2factions": [],
   ],
   "gamemode": "RAAS",
   "layerVersion": "v1",
@@ -215,10 +220,6 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
     "factions": [],
     "team1": [],
     "team2": [],
-  ],
-  "factions" : [
-    "team1factions": [],
-    "team2factions": [],
   ],
 }
 ```
