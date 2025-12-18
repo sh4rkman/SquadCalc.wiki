@@ -6,15 +6,13 @@
 
 Want to fork, clone, contribute ? Here's a quick overview.
 
-## Clone and install
+## Installation
 
 ```
 git clone https://github.com/sh4rkman/SquadCalc.git
 cd SquadCalc
 npm ci
 ```
-
-## NPM scripts
 
 ### Running a development server
 
