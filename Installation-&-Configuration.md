@@ -16,13 +16,13 @@ npm ci
 
 ### Running a development server
 
-The folowing npm script will launch squadcalc in watch-mode : you can code and test at the same time.
+The following npm script will launch squadcalc in watch-mode : you can code and test at the same time.
 ```
 npm run start
 ```
 ### Bundling for production
 
-The folowing script will build a production-ready bundle in the `/dist/` folder , see [bellow](https://github.com/sh4rkman/SquadCalc/wiki/Installation-%26-Code-tour/#bundler--webserver).
+The following script will build a production-ready bundle in the `/dist/` folder , see [bellow](https://github.com/sh4rkman/SquadCalc/wiki/Installation-%26-Code-tour/#bundler--webserver).
 
 ```
 npm run build
