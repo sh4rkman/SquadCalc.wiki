@@ -62,6 +62,66 @@ INDEX=true
 DISABLE_FACTIONS=false
 ```
 
+## Nginx Reverse Proxy
+
+You'll need to run squadcalc behind a reverse proxy in order to handle API request and forward them to `https://squadcalc.app/api/v2` with an API Key.
+Here's an example Nginx conf file to use in your setup :  
+- replace `proxy_set_header X-API-Key "1234-1234-1234-1234-1234";` with your own API key.
+- Update `root /PATH/TO/squadcalc/dist;` to point to your SquadCalc frontend build.
+
+```
+# HTTP Configuration
+server {
+    listen         80;
+    listen         [::]:80;
+    server_name    squadcalc.mydomain.com  www.squadcalc.mydomain.com;
+    return         301 https://squadcalc.mydomain.com$request_uri;
+}
+
+
+# HTTPS Configuration
+server {
+
+    listen                    443 ssl http2;
+    listen                    [::]:443 ssl http2;
+    server_name               squadcalc.mydomain.com www.squadcalc.mydomain.com;
+
+    location ^~ /api/v2/ {
+        proxy_pass https://squadcalc.app;
+        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";
+        # Basic proxy headers
+        proxy_set_header X-Real-IP         $remote_addr;
+        proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        # WebSocket support
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade    $http_upgrade;
+        proxy_set_header Connection "upgrade";
+        # TLS to upstream
+        proxy_ssl_server_name on;
+        # Keep WebSocket alive
+        proxy_read_timeout 3600s;
+    }
+    
+    # Default Path
+    root /change/your/path/to/squadcalc/dist/;
+
+    # gzip
+    gzip on;
+    gzip_types text/plain application/json application/xml text/css text/javascript application/javascript;
+  
+    # SSL Configuration
+    ssl_certificate           /etc/letsencrypt/live/squadcalc.mydomain.com/fullchain.pem;
+    ssl_certificate_key       /etc/letsencrypt/live/squadcalc.mydomain.com/privkey.pem;
+    ssl_protocols             TLSv1.2 TLSv1.3;
+    add_header                Strict-Transport-Security "max-age=63072000";
+}
+
+
+```
+
+
+
 ## Bundler & WebServer
 
 Squadcalc is using Webpack as a code bundler: using `npm run build` will launch webpack and create a ready-for-production bundle inside a `dist` folder that can be deployed and fed to any web server instance of your own.
