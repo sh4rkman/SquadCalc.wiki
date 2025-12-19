@@ -25,7 +25,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 
 
-## Dev & Contribute 💻
+## Re-Hosting & Contributing 💻
 
 * [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
     * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
