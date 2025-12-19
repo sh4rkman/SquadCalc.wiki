@@ -6,7 +6,7 @@
 
 Want to fork, clone, contribute ? Here's a quick overview.
 
-## Installation
+## Clone
 
 ```
 git clone https://github.com/sh4rkman/SquadCalc.git
