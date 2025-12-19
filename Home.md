@@ -27,7 +27,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 
 ## Dev & Contribute 💻
 
-* [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
+* [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
     * [Clone](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#clone-and-install)
     * [Running in local](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#running-a-development-local-server)
     * [Quick code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour#quick-code-tour)
