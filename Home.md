@@ -27,8 +27,8 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 
 ## Re-Hosting & Contributing 💻
 
-* [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
-    * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
+* [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
+    * [Cloning](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#clone)
     * [Configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#configuration)
     * [Nginx Reverse Proxy & API Key](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy)
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
