@@ -28,14 +28,15 @@ The following script will build a production-ready bundle in the `/dist/` folder
 npm run build
 ```
 
-## Nginx Reverse Proxy
+## Nginx Reverse Proxy for rehosting
 
-You'll need to run squadcalc behind a reverse proxy in order to handle API request and forward them to `https://squadcalc.app/api/v2` with an API Key.
+When rehosting the app, you'll need to run squadcalc behind a reverse proxy in order to handle API request and forward them to `https://squadcalc.app/api/v2` with an API Key. (get your API Key on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP))
+
 Here's an example Nginx conf file to use in your setup :  
 - replace `proxy_set_header X-API-Key "1234-1234-1234-1234-1234";` with your own API key.
 - Update `root /PATH/TO/squadcalc/dist;` to point to your SquadCalc frontend build.
 
-```
+```nginx
 # HTTP Configuration
 server {
     listen         80;
@@ -54,7 +55,7 @@ server {
 
     location ^~ /api/v2/ {
         proxy_pass https://squadcalc.app;
-        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";
+        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";                  # Need to be changed
         # Basic proxy headers
         proxy_set_header X-Real-IP         $remote_addr;
         proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
@@ -70,7 +71,7 @@ server {
     }
     
     # Default Path
-    root /change/your/path/to/squadcalc/dist/;
+    root /change/your/path/to/squadcalc/dist/;                                   # Need to be changed
 
     # gzip
     gzip on;
@@ -86,35 +87,35 @@ server {
 
 ```
 
-## Configuration
+## (Optional) Configuration
 
-When forking this project, you will need to configure a `.env` file to define specific environment variables.
+You can configure a `.env` file to define specific environment variables.
 The `.env` file need to placed at the root of the project.
 
 
 Example `.env` file for production use :
 
-```bash
-# Base URL for the API the application communicates with.
-# Disable or leave empty if you don't want to use API features (publishing markers & heatmaps)
-# Note that official API access need to be obtained first, see : https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation
-#API_URL=https://beta.squadcalc.app/api
-API_URL=https://squadcalc.app/api
+```dotenv
 
-# Enable or disable WebSocket functionality for SquadMortarOverlay
+# Enable or disable WebSocket functionality for SquadMortarOverlay (default to disabled)
 # If set to 'true' SquadCalc will try to open a socket with any running local instance of squadmortaroverlay.exe
 # see https://github.com/Devil4ngle/SquadMortarOverlay
-WEBSOCKET=true
+# WEBSOCKET=true
 
 # Enable or disable search engine indexing
 # If set to 'true' a robots.txt with allow all will be created
-# If set to 'false' a robots.txt with disallow all will be created
-INDEX=true
+# If set to 'false' a robots.txt with disallow all will be created (default)
+# INDEX=true
 
 # Enable or disable Factions/Vehicles functions
 # If set to 'true' no faction will be displayed after selecting a layer
 # Default to false
-DISABLE_FACTIONS=false
+# DISABLE_FACTIONS=true
+
+# Specify the port to run the local webserver on when using `npm run start`
+# Defaut to :3000
+# DEV_PORT 1234
+
 ```
 
 
