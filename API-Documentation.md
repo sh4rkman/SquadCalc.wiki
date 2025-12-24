@@ -240,4 +240,4 @@ When calling the API, the following names are to be used to fill queries:
 
 `Mortar`, `UB-32`, `HellCannon`, `Tech.Mortar`, `Tech.UB-32`,  
 `BM-21Grad`, `M1064M121`, `Mk19`, `T62.DUMP.TRUCK`, `MTLB_FAB500`,  
-`HIMARS`, `TOS-1A`, `M109`, `BTR4-AGS`, `M777`, 'MO120RTF1', 'Ural-HellCannon'
+`HIMARS`, `TOS-1A`, `M109`, `BTR4-AGS`, `M777`, `MO120RTF1`, `Ural-HellCannon`
