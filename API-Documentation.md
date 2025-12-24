@@ -11,7 +11,9 @@
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
   * [Layer](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layer)
+  * [Layer Informations](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation/_edit#layer-information)
   * [Servers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#servers-%EF%B8%8F)
+
 
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
@@ -171,57 +173,42 @@ GET https://beta.squadcalc.app/api/v2/get/layers?map=AlBasrah
 
 <br>
 
-## Layer
+## Layer Information
 
-Retrieve a layer assets, capture points, factions, units, boundaries, borders, and other data for a given layer name.
+Retrieve a quick description of a layer (map, size, tickets and a thumbnail) for a given layer name.  
+This is usefull for writting discord bot or website showing the current layer played on a sever.
+
+Layer thumbnails example :
+<div><img width="350px" src="https://beta.squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp" alt="thumbnail"></div>
+<br>
+
+
+![thumbnail example]()
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/layer&name=LAYER_NAME`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/mapInfo&name=LAYER_NAME`
 * **Query Parameters**:
   * `layer` (_required_): The name of a layer returned by `/api/v2/get/layers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/layer?name=AlBasrah_RAAS_v1
+GET https://beta.squadcalc.app/api/v2/get/mapInfo?name=albasrah_raas_v1
 ```
 
 ### **Response:**
 
 ```json
 {
-  "assets": [
-    "deployables": [],
-    "helipads": [],
-  ],
-  "border": [], // Playable Aera
-  "capturePoints": [
-    "clusters": [],  
-    "destructionObject": [], // Destruction
-    "hexs": [], // Territory Control
-    "lanes": [], // RAAS
-    "points": [], // AAS
-    "type": "RAASLane Graph",
-  ],
-  "factions" : [
-    "team1factions": [],
-    "team2factions": [],
-  ],
-  "gamemode": "RAAS",
+  "name": "Al Basrah RAAS v1",
+  "map": "Al Basrah",
+  "gameMode": "RAAS",
   "layerVersion": "v1",
-  "mapAssets" : [
-    "protectionZones": [],
-  ],
-  "mapId": "Gorodok",
-  "mapName": "Gorodok",
-  "mapTextureCorners": [],
-  "objectives": [],
-  "rawName": "Gorodok_AAS_v1",
-  "teamConfigs" : [
-    "factions": [],
-    "team1": [],
-    "team2": [],
-  ],
+  "layerSize": "3.8x3.7 km",
+  "team1Tickets": 250,
+  "team2Tickets": 250,
+  "thumbnail": "https://beta.squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp",
+  "squadCalcLink": "https://beta.squadcalc.app/?map=AlBasrah&layer=RAASv1"
 }
 ```
 
