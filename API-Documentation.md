@@ -11,6 +11,8 @@
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
   * [Layer](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layer)
+  * [Servers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#servers-%EF%B8%8F)
+
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 <br><br>
@@ -227,7 +229,7 @@ GET https://beta.squadcalc.app/api/v2/get/layer?name=AlBasrah_RAAS_v1
 
 ## Servers 🖥️
 
-Retrieve the current server list from [Battlemetrics.com](https://www.battlemetrics.com/)
+Retrieve the current server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
 ⚠️The list only contains active servers with at least 1 player, and playing a layer known by squadcalc (aka no modded layers).
 
 ### **Request:**
