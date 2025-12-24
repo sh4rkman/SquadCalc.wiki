@@ -46,7 +46,7 @@ Retrieve if API is live or not.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/health`
+* **URL**: `https://beta.squadcalc.app/api/v2/health`
 
 
 ### **Response:**
@@ -62,15 +62,15 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/weapons`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/weapons`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/get/weapons?map=Gorodok
+GET https://beta.squadcalc.app/api/v2/get/weapons?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/v2/get/weapons?map=Gorodok
 ```
 
 ### **Response:**
@@ -99,15 +99,15 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/targets`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/targets`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/get/targets?map=Gorodok
+GET https://beta.squadcalc.app/api/v2/get/targets?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/v2/get/targets?map=Gorodok
 ```
 
 
@@ -136,13 +136,13 @@ Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given ma
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/layers&map=MAP_NAME`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/layers&map=MAP_NAME`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
+GET https://beta.squadcalc.app/api/v2/get/layers?map=AlBasrah
 ```
 ### **Response:**
 
@@ -175,13 +175,13 @@ Retrieve a layer assets, capture points, factions, units, boundaries, borders, a
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/layer&name=LAYER_NAME`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/layer&name=LAYER_NAME`
 * **Query Parameters**:
-  * `layer` (_required_): The name of a layer returned by `/api/get/layers`
+  * `layer` (_required_): The name of a layer returned by `/api/v2/get/layers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
+GET https://beta.squadcalc.app/api/v2/get/layer?name=AlBasrah_RAAS_v1
 ```
 
 ### **Response:**
@@ -222,6 +222,34 @@ GET https://beta.squadcalc.app/api/get/layer?name=AlBasrah_RAAS_v1
   ],
 }
 ```
+
+<br>
+
+## Servers 🖥️
+
+Retrieve the current server list from [Battlemetrics.com](https://www.battlemetrics.com/)
+⚠️The list only contains active servers with at least 1 player, and playing a layer known by squadcalc (aka no modded layers).
+
+### **Request:**
+* **Method**: `GET`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/servers`
+
+Query Parameters Example:
+```bash
+GET https://beta.squadcalc.app/api/v2/get/servers
+```
+
+### **Response:**
+
+```json
+{
+  "succes": true
+  "servers": [], // servers data
+  "total": 149
+}
+```
+
+
 
 <br><br>
 # Query Parameters
