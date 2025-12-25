@@ -24,7 +24,7 @@
 # API 🛠️
 
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
-
+  * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 # Dev & Contribute 👋🏼
 
 * [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
