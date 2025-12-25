@@ -230,7 +230,7 @@ GET https://beta.squadcalc.app/api/v2/get/mapInfo?name=albasrah_raas_v1
 
 ## Servers 🖥️
 
-Retrieve the current server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
+Retrieve the current Squad server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
 ⚠️The list only contains active servers with at least 1 player, and playing a layer known by squadcalc (aka no modded layers).
 
 ### **Request:**
