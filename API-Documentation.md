@@ -17,7 +17,7 @@
 
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
-<br><br>
+<br>
 # Introduction 👋🏼
 
 SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics or for the creation of heatmaps.
