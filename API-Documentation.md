@@ -46,7 +46,7 @@ To get access to the API for your project, please contact me directly on [Github
 
 # API for development
 
-A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
+A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api/v2/
 
 The Beta API is not to be used for production because of it's restriction : 
 * Only a few maps have layers available
