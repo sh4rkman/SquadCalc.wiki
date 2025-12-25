@@ -14,7 +14,6 @@
   * [Layer Informations](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation/#layer-information)
   * [Servers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#servers-%EF%B8%8F)
 
-
 * [Query Parameters](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#query-parameters)
 
 <br>  
@@ -25,12 +24,26 @@ SquadCalc collects and aggregates data from players through the official website
 
 This API also expose some game Data extracted from the SDK as layers and factions.
 
-<br><br>
+<br>
+
 # Getting Access
 
+## API Key
 To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
-<br><br>
+## Usage
+
+1. URL Parameter (apiKey)
+
+`http://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
+
+2. Header (X-API-Key)
+
+`curl -X GET "http://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1" \
+  -H "X-API-Key: YOUR_API_KEY"`
+
+<br>
+
 # API for development
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api
