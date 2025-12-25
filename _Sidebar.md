@@ -23,7 +23,7 @@
 # API 🛠️
 
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
-  * [API Key](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
+  * [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
   * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
 
 
