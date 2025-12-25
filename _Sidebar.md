@@ -30,8 +30,12 @@
 
 # Dev & Contribute 👋🏼
 
-* [Installation & Code tour](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Code-tour)
+* [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
+    * [Cloning](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#clone)
+    * [Configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#configuration)
+    * [Nginx Reverse Proxy & API Key](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy)
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
+
 
 # See also 🔍
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
