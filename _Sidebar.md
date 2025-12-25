@@ -27,6 +27,7 @@
   * [API Key](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
   * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
 
+***
 
 # Re-Host & Contribute 🖥️
 
@@ -36,6 +37,7 @@
     * [Reverse Proxy & API](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy)
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
 
+***
 
 # See also 🔍
 * [ChangeLog](https://github.com/sh4rkman/SquadCalc/blob/master/CHANGELOG.md)
