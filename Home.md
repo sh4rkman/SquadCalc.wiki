@@ -23,6 +23,8 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 ## API 🛠️
 
 * [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
+  * [API Key](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
+  * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
 
 
 ## Re-Hosting & Contributing 💻
