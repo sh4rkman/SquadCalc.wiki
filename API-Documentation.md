@@ -187,7 +187,7 @@ Layer thumbnails example :
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/mapInfo&name=LAYER_NAME`
+* **URL**: `https://beta.squadcalc.app/api/v2/get/mapInfo?name=LAYER_NAME`
 * **Query Parameters**:
   * `layer` (_required_): The name of a layer returned by `/api/v2/get/layers`
 
