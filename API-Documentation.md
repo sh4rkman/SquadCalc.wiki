@@ -33,6 +33,8 @@ To get access to the API for your project, please contact me directly on [Github
 
 ## Usage
 
+*⚠️This following examples are meant for calling the API from your own app or browser. If you are planning to rehost squadcalc see the [nginx reverse proxy configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy-for-rehosting) instead.* 
+
 1. URL Parameter (apiKey)
 
 `http://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
