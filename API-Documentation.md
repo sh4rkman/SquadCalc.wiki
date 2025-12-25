@@ -11,7 +11,7 @@
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
   * [Layer](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layer)
-  * [Layer Informations](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation/_edit#layer-information)
+  * [Layer Informations](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation/#layer-information)
   * [Servers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#servers-%EF%B8%8F)
 
 
