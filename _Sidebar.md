@@ -28,7 +28,7 @@
   * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
 
 
-# Dev & Contribute 👋🏼
+# Re-Hosting & Contributing 🖥️
 
 * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
     * [Cloning](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#clone)
