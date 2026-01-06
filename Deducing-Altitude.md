@@ -26,6 +26,10 @@ See [Adding a new map](https://github.com/sh4rkman/SquadCalc/wiki/Adding-new-map
 
 ## Steps to Determine Height
 
+> Note: since mid-2024, the following method is done server side, squadcalc now just receive a `heightmap.json` file with pre-calculated heights for each pixel. This avoid the heightmap canvas getting blocked by some browsers [anti-fingerprinting securities](https://en.wikipedia.org/wiki/Canvas_fingerprinting), and allow faster calculations when reading hundreds of heights directly from memory.  
+
+<br>
+
 1. Load the Heightmap: 
 
 We start by loading the heightmap image into a hidden html canvas. This image uses colors to represent heights – blue for lower areas and red for higher areas.
