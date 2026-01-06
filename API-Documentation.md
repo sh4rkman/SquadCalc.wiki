@@ -33,16 +33,21 @@ To get access to the API for your project, please contact me directly on [Github
 
 ## Usage
 
-*⚠️This following examples are meant for calling the API from your own app or browser. If you are planning to rehost squadcalc see the [nginx reverse proxy configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy-for-rehosting) instead.* 
+*⚠️This following examples are meant for calling the API from your own app or browser.  
+If you are planning to rehost squadcalc see the [nginx reverse proxy configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy-for-rehosting) instead.* 
+
+
 
 1. URL Parameter (apiKey)
 
-`http://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
+`https://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
 
 2. Header (X-API-Key)
 
-`curl -X GET "http://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1" \
+`curl -X GET "https://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1" \
   -H "X-API-Key: YOUR_API_KEY"`
+
+Calls must be done over `https` protocol.
 
 <br>
 
@@ -50,7 +55,7 @@ To get access to the API for your project, please contact me directly on [Github
 
 A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api/v2/
 
-The Beta API is not to be used for production because of it's restriction : 
+The Beta API is not to be used for production because of it's restrictions : 
 * Only a few maps have layers available
 * Sessions are restricted to 2 maximum users
 * Heatmaps are either incomplete or full of fake data
