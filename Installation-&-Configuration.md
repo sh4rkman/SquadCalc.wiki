@@ -105,12 +105,12 @@ Example `.env` file for production use :
 # Enable or disable WebSocket functionality for SquadMortarOverlay (default to disabled)
 # If set to 'true' SquadCalc will try to open a socket with any running local instance of squadmortaroverlay.exe
 # see https://github.com/Devil4ngle/SquadMortarOverlay
-# WEBSOCKET=true
+WEBSOCKET=true
 
 # Enable or disable search engine indexing
 # If set to 'true' a robots.txt with allow all will be created
 # If set to 'false' a robots.txt with disallow all will be created (default)
-# INDEX=true
+INDEX=true
 
 # Enable or disable Factions/Vehicles functions
 # If set to 'true' no faction will be displayed after selecting a layer
