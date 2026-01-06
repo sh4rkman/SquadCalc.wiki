@@ -16,7 +16,9 @@ npm ci
 
 ### Running a development server
 
-The following npm script will launch squadcalc in watch-mode : you can code and test at the same time.
+The following npm script will launch squadcalc in watch-mode : you can code and test at the same time.  
+By default dev server run on http://localhost:3000, but you can change the default port if need (see [configuration](#optional-configuration) below.
+
 ```
 npm run start
 ```
