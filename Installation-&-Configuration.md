@@ -22,7 +22,8 @@ npm run start
 ```
 ### Bundling for production
 
-The following script will build a production-ready bundle in the `/dist/` folder , see [bellow](https://github.com/sh4rkman/SquadCalc/wiki/Installation-%26-Code-tour/#bundler--webserver).
+The following script will build a production-ready bundle in the `/dist/` folder.  
+You can then feed this folder to your webserver, like in the nginx configuration file below.
 
 ```
 npm run build
@@ -33,8 +34,11 @@ npm run build
 When rehosting the app, you'll need to run squadcalc behind a reverse proxy in order to handle API request and forward them to `https://squadcalc.app/api/v2` with an API Key. (get your API Key on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP))
 
 Here's an example Nginx conf file to use in your setup :  
-- replace `proxy_set_header X-API-Key "1234-1234-1234-1234-1234";` with your own API key.
-- Update `root /PATH/TO/squadcalc/dist;` to point to your SquadCalc frontend build.
+1. replace `squadcalc.mydomain.com` with whatever your domain is.  
+2. replace `proxy_set_header X-API-Key "1234-1234-1234-1234-1234";` with your own API key.
+3. Update `root /PATH/TO/squadcalc/dist;` to point to your SquadCalc frontend build.
+
+<br>
 
 ```nginx
 # HTTP Configuration
@@ -53,10 +57,11 @@ server {
     listen                    [::]:443 ssl http2;
     server_name               squadcalc.mydomain.com www.squadcalc.mydomain.com;
 
+    # Proxy API requests to squadcalc.app
     location ^~ /api/v2/ {
         proxy_pass https://squadcalc.app;
-        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";                  # Need to be changed
-        # Basic proxy headers
+        # Forward the IP/APIKEY in the headers
+        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";         # Need to be changed
         proxy_set_header X-Real-IP         $remote_addr;
         proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
@@ -64,14 +69,13 @@ server {
         proxy_http_version 1.1;
         proxy_set_header Upgrade    $http_upgrade;
         proxy_set_header Connection "upgrade";
+        proxy_read_timeout 3600s;
         # TLS to upstream
         proxy_ssl_server_name on;
-        # Keep WebSocket alive
-        proxy_read_timeout 3600s;
     }
     
     # Default Path
-    root /change/your/path/to/squadcalc/dist/;                                   # Need to be changed
+    root /change/your/path/to/squadcalc/dist/;                         # Need to be changed
 
     # gzip
     gzip on;
@@ -80,7 +84,6 @@ server {
     # SSL Configuration
     ssl_certificate           /etc/letsencrypt/live/squadcalc.mydomain.com/fullchain.pem;
     ssl_certificate_key       /etc/letsencrypt/live/squadcalc.mydomain.com/privkey.pem;
-    ssl_protocols             TLSv1.2 TLSv1.3;
     add_header                Strict-Transport-Security "max-age=63072000";
 }
 
