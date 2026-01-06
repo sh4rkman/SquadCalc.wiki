@@ -27,6 +27,9 @@ where  :
 * `x` the distances between weapon and target _(previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-distance-and-bearing#finding-distance))_  
 * `y` the height difference between weapon and target _(previously discussed [here](https://github.com/sh4rkman/SquadCalc/wiki/Deducing-Altitude#steps-to-determine-height))_  
 
+> Note about the gravity value use by squadcalc :  
+The SquadSDK gravity is in reality set to `9.8`, but i found out over hours of testing that using 9.78 is way more precise. If you find out why, reach me out!
+
 ## Application
 
 For our previous example, we found that weapon and target are 632.46m from each others, let's simplify and say there is no height difference :
