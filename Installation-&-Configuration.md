@@ -38,7 +38,7 @@ When rehosting the app, you'll need to run squadcalc behind a reverse proxy in o
 Here's an example Nginx conf file to use in your setup :  
 1. replace `squadcalc.mydomain.com` with whatever your domain is.  
 2. replace `proxy_set_header X-API-Key` with your own API key.
-3. Update `root` to point to your SquadCalc frontend build.
+3. Update `root` to point to your SquadCalc `/dist/` folder.
 
 <br>
 
