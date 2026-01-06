@@ -17,7 +17,7 @@ npm ci
 ### Running a development server
 
 The following npm script will launch squadcalc in watch-mode : you can code and test at the same time.  
-By default dev server run on http://localhost:3000, but you can change the default port if need (see [configuration](#optional-configuration) below.
+By default dev server will run on http://localhost:3000, but you can change the default port if need (see [configuration](#optional-configuration) below).
 
 ```
 npm run start
@@ -25,7 +25,7 @@ npm run start
 ### Bundling for production
 
 The following script will build a production-ready bundle in the `/dist/` folder.  
-You can then feed this folder to your webserver, like in the nginx configuration file below.
+You can then feed this folder to your webserver, like in the nginx configuration file [below](#nginx-reverse-proxy-for-rehosting).
 
 ```
 npm run build
