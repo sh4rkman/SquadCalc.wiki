@@ -3,8 +3,6 @@
 </p>
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
-* [Getting Access](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#getting-access)
-* [API for development](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#api-for-development)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
   * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
   * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons-)
@@ -26,25 +24,16 @@ This API also expose some game Data extracted from the SDK as layers and faction
 
 <br>
 
-# Getting Access
-
-## API Key
-To get access to the API for your project, please contact me directly on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP).
 
 ## Usage
 
-*⚠️This following examples are meant for calling the API from your own app or browser.  
-If you are planning to rehost squadcalc see the [nginx reverse proxy configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy-for-rehosting) instead.* 
-
-
-
 1. URL Parameter (apiKey)
 
-`https://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
+`https://beta.squadcalc.app/api/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
 
 2. Header (X-API-Key)
 
-`curl -X GET "https://beta.squadcalc.app/api/v2/get/layer?name=mutaha_raas_v1" \
+`curl -X GET "https://beta.squadcalc.app/api/get/layer?name=mutaha_raas_v1" \
   -H "X-API-Key: YOUR_API_KEY"`
 
 Calls must be done over `https` protocol.
@@ -53,12 +42,7 @@ Calls must be done over `https` protocol.
 
 # API for development
 
-A "beta" API is available for testing needs, without any access restriction at https://beta.squadcalc.app/api/v2/
-
-The Beta API is not to be used for production because of it's restrictions : 
-* Only a few maps have layers available
-* Sessions are restricted to 2 maximum users
-* Heatmaps are either incomplete or full of fake data
+A "beta" API is available for testing needs at https://beta.squadcalc.app/api/
 
 <br><br>
 # Routes
@@ -71,7 +55,7 @@ Retrieve if API is live or not.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/health`
+* **URL**: `https://beta.squadcalc.app/api/health`
 
 
 ### **Response:**
@@ -87,15 +71,15 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/weapons`
+* **URL**: `https://beta.squadcalc.app/api/get/weapons`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/weapons?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/v2/get/weapons?map=Gorodok
+GET https://beta.squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/get/weapons?map=Gorodok
 ```
 
 ### **Response:**
@@ -124,15 +108,15 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/targets`
+* **URL**: `https://beta.squadcalc.app/api/get/targets`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/targets?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/v2/get/targets?map=Gorodok
+GET https://beta.squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
+GET https://beta.squadcalc.app/api/get/targets?map=Gorodok
 ```
 
 
@@ -161,13 +145,13 @@ Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given ma
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/layers&map=MAP_NAME`
+* **URL**: `https://beta.squadcalc.app/api/get/layers&map=MAP_NAME`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/layers?map=AlBasrah
+GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
 ```
 ### **Response:**
 
@@ -208,13 +192,13 @@ Layer thumbnails example :
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/mapInfo?name=LAYER_NAME`
+* **URL**: `https://beta.squadcalc.app/api/get/mapInfo?name=LAYER_NAME`
 * **Query Parameters**:
-  * `layer` (_required_): The name of a layer returned by `/api/v2/get/layers`
+  * `layer` (_required_): The name of a layer returned by `/api/get/layers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/mapInfo?name=albasrah_raas_v1
+GET https://beta.squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
 ```
 
 ### **Response:**
@@ -242,11 +226,11 @@ Retrieve the current Squad server list from [Battlemetrics.com](https://www.batt
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/v2/get/servers`
+* **URL**: `https://beta.squadcalc.app/api/get/servers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/v2/get/servers
+GET https://beta.squadcalc.app/api/get/servers
 ```
 
 ### **Response:**
