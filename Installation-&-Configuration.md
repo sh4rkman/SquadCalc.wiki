@@ -31,14 +31,56 @@ You can then feed this folder to your webserver, like in the nginx configuration
 npm run build
 ```
 
-## Nginx Reverse Proxy for rehosting
 
-When rehosting the app, you'll need to run squadcalc behind a reverse proxy in order to handle API request and forward them to `https://squadcalc.app/api/v2` with an API Key. (get your API Key on [Github](https://github.com/sh4rkman), or [Discord](https://discord.gg/BNPAc5kEJP))
+
+## Configuration
+
+You can configure a `.env` file to define specific environment variables.
+The `.env` file need to placed at the root of the project.
+
+
+Example `.env` file for production use :
+
+```dotenv
+##################
+#     GENERAL    #
+##################
+
+# API Adress to use (REQUIRED)
+# Should either be squadcalc.app/api or your own adresse if you proxy /api requests
+API_URL=https://squadcalc.app/api
+
+# Enable or disable search engine indexing (Default: false)
+# If set to 'true' a robots.txt with 'allow all' will be created when running `npm run start`
+SEARCH_ENGINES=true
+                                                     
+# Enable or disable WebSocket functionality for SquadMortarOverlay (https://github.com/Devil4ngle/SquadMortarOverlay)
+# If set to 'true' SquadCalc will try to open a socket with any running local instance of squadmortaroverlay.exe
+SMO_WEBSOCKET=true
+
+
+##################
+#   DEV SERVER   #
+##################
+
+# Custom port when running `npm run start`
+# Default: 3000
+DEV_SERVER_PORT=3000
+
+# Should `npm run start` open automatically in a new tab
+# Default: true
+DEV_SERVER_AUTO_OPEN=true
+
+```
+
+## Nginx & Reverse Proxy the API calls
+
+When rehosting the app, you might want to use NGINX to serve squadcalc behind a domain and proxying API calls.
+Here's an example config for this.
 
 Here's an example Nginx conf file to use in your setup :  
-1. replace `squadcalc.mydomain.com` with whatever your domain is.  
-2. replace `proxy_set_header X-API-Key` with your own API key.
-3. Update `root` to point to your SquadCalc `/dist/` folder.
+1. In the `.env` file set the `API_URL` to `https://squadcalc.mydomain.com`
+2. Set up the nginx conf bellow so it catch these API calls and redirect them to squadcalc.app/api
 
 <br>
 
@@ -60,10 +102,8 @@ server {
     server_name               squadcalc.mydomain.com www.squadcalc.mydomain.com;
 
     # Proxy API requests to squadcalc.app
-    location ^~ /api/v2/ {
+    location ^~ /api/ {
         proxy_pass https://squadcalc.app;
-        # Forward the IP/APIKEY in the headers
-        proxy_set_header X-API-Key "1234-1234-1234-1234-1234";         # Need to be changed
         proxy_set_header X-Real-IP         $remote_addr;
         proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
@@ -91,38 +131,6 @@ server {
 
 
 ```
-
-## (Optional) Configuration
-
-You can configure a `.env` file to define specific environment variables.
-The `.env` file need to placed at the root of the project.
-
-
-Example `.env` file for production use :
-
-```dotenv
-
-# Enable or disable WebSocket functionality for SquadMortarOverlay (default to disabled)
-# If set to 'true' SquadCalc will try to open a socket with any running local instance of squadmortaroverlay.exe
-# see https://github.com/Devil4ngle/SquadMortarOverlay
-WEBSOCKET=true
-
-# Enable or disable search engine indexing
-# If set to 'true' a robots.txt with allow all will be created
-# If set to 'false' a robots.txt with disallow all will be created (default)
-INDEX=true
-
-# Enable or disable Factions/Vehicles functions
-# If set to 'true' no faction will be displayed after selecting a layer
-# Default to false
-# DISABLE_FACTIONS=true
-
-# Specify the port to run the local webserver on when using `npm run start`
-# Defaut to :3000
-# DEV_PORT 1234
-
-```
-
 
 
 <p align="center">
