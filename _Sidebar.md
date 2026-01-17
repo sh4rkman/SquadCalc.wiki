@@ -37,7 +37,7 @@
 * [Installation](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration)
     * [Cloning](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#clone)
     * [Configuration](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#configuration)
-    * [Reverse Proxy & API](https://github.com/sh4rkman/SquadCalc/wiki/Installation-&-Configuration#nginx-reverse-proxy)
+    * [Reverse Proxy & API](https://github.com/sh4rkman/SquadCalc/wiki/Installation-%26-Configuration/#nginx--reverse-proxy-the-api-calls)
 * [Translating SquadCalc](https://github.com/sh4rkman/SquadCalc/wiki/Translating-SquadCalc)
 
 
