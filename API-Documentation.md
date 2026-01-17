@@ -38,13 +38,8 @@ This API also expose some game Data extracted from the SDK as layers and faction
 
 Calls must be done over `https` protocol.
 
+
 <br>
-
-# API for development
-
-A "beta" API is available for testing needs at https://beta.squadcalc.app/api/
-
-<br><br>
 # Routes
 
 <br>
