@@ -22,7 +22,7 @@ Here you can learn how squadcalc works under the hood, and how to contribute.
 
 ## API 🛠️
 
-* [Documentation](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
+* [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
   * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
   * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons-)
