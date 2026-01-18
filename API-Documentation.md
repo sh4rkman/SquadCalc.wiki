@@ -25,22 +25,6 @@ This API also expose some game Data extracted from the SDK as layers and faction
 <br>
 
 
-## Usage
-
-1. URL Parameter (apiKey)
-
-`https://beta.squadcalc.app/api/get/layer?name=mutaha_raas_v1&apiKey=YOUR_API_KEY`
-
-2. Header (X-API-Key)
-
-`curl -X GET "https://beta.squadcalc.app/api/get/layer?name=mutaha_raas_v1" \
-  -H "X-API-Key: YOUR_API_KEY"`
-
-Calls must be done over `https` protocol.
-
-
-<br>  
-
 # Routes
 
 <br>
