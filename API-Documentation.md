@@ -35,7 +35,7 @@ Retrieve if API is live or not.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/health`
+* **URL**: `https://squadcalc.app/api/health`
 
 
 ### **Response:**
@@ -51,15 +51,15 @@ Retrieve weapon placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/weapons`
+* **URL**: `https://squadcalc.app/api/get/weapons`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/get/weapons?map=Gorodok
+GET https://squadcalc.app/api/get/weapons?map=AlBasrah&weapon=Mortar
+GET https://squadcalc.app/api/get/weapons?map=Gorodok
 ```
 
 ### **Response:**
@@ -88,15 +88,15 @@ Retrieve target placement data for a specific map. If a weapon is provided, the 
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/targets`
+* **URL**: `https://squadcalc.app/api/get/targets`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
   * `weapon` (_optional_): The [name of the weapon](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapon-types) used for placing the target (case-insensitive). If omitted, data for all weapons is returned.
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
-GET https://beta.squadcalc.app/api/get/targets?map=Gorodok
+GET https://squadcalc.app/api/get/targets?map=AlBasrah&weapon=Mortar
+GET https://squadcalc.app/api/get/targets?map=Gorodok
 ```
 
 
@@ -125,13 +125,13 @@ Retrieve a list of available RAAS/AAS/Invasion/Destruction layers for a given ma
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/layers&map=MAP_NAME`
+* **URL**: `https://squadcalc.app/api/get/layers&map=MAP_NAME`
 * **Query Parameters**:
   * `map` (_required_): The [name of the map](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#map-names) (case-insensitive).
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/layers?map=AlBasrah
+GET https://squadcalc.app/api/get/layers?map=AlBasrah
 ```
 ### **Response:**
 
@@ -164,7 +164,7 @@ Retrieve a quick description of a layer (map, size, tickets and a thumbnail) for
 This is usefull for writting discord bot or website showing the current layer played on a sever.
 
 Layer thumbnails example :
-<div><img width="350px" src="https://beta.squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp" alt="thumbnail"></div>
+<div><img width="350px" src="https://squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp" alt="thumbnail"></div>
 <br>
 
 
@@ -172,13 +172,13 @@ Layer thumbnails example :
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/mapInfo?name=LAYER_NAME`
+* **URL**: `https://squadcalc.app/api/get/mapInfo?name=LAYER_NAME`
 * **Query Parameters**:
   * `layer` (_required_): The name of a layer returned by `/api/get/layers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
+GET https://squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
 ```
 
 ### **Response:**
@@ -192,8 +192,8 @@ GET https://beta.squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
   "layerSize": "3.8x3.7 km",
   "team1Tickets": 250,
   "team2Tickets": 250,
-  "thumbnail": "https://beta.squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp",
-  "squadCalcLink": "https://beta.squadcalc.app/?map=AlBasrah&layer=RAASv1"
+  "thumbnail": "https://squadcalc.app/api/img/thumbnails/AlBasrah_RAAS_v1.webp",
+  "squadCalcLink": "https://squadcalc.app/?map=AlBasrah&layer=RAASv1"
 }
 ```
 
@@ -202,15 +202,16 @@ GET https://beta.squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
 ## Servers 🖥️
 
 Retrieve the current Squad server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
-⚠️The list only contains active servers with at least 1 player, and playing a layer known by squadcalc (aka no modded layers).
+
+> ⚠️ Data freshness can vary from one server to another. Servers with a fixed map rotation tends to be updated every few seconds while servers with map voting enabled are refreshed every 4-8minutes. The list only contains active servers with at least 1 player.
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://beta.squadcalc.app/api/get/servers`
+* **URL**: `https://squadcalc.app/api/get/servers`
 
 Query Parameters Example:
 ```bash
-GET https://beta.squadcalc.app/api/get/servers
+GET https://squadcalc.app/api/get/servers
 ```
 
 ### **Response:**
