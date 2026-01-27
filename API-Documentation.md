@@ -20,7 +20,7 @@
 
 SquadCalc collects and aggregates data from players through the official website and by placing markers. This data is gathered anonymously to build a database of "common places" where players typically position their weapons and where they frequently shoot. This information enables the generation of usage statistics or for the creation of heatmaps.
 
-This API also expose some game Data extracted from the SDK as layers and factions.
+This API also exposes some game Data extracted from the SDK as layers and factions.
 
 <br>
 
