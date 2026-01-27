@@ -4,7 +4,7 @@
 
 * [Introduction](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#introduction)
 * [Routes](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#routes)
-  * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health)
+  * [Health](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#health-)
   * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons-)
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
