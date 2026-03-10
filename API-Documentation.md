@@ -202,7 +202,7 @@ GET https://squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
 
 Retrieve the current Squad server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
 
-> ⚠️ Data freshness can vary from one server to another. Servers with a fixed map rotation tends to be updated every few seconds while servers with map voting enabled are refreshed every 4-8minutes. The list only contains active servers with at least 1 player.
+> ⚠️ Data freshness can vary from one server to another. Servers with map voting enabled tends to be updated every few seconds while servers with a fixed map rotation are refreshed every 4-8minutes. The list only contains active servers with at least 1 player.
 
 ### **Request:**
 * **Method**: `GET`
