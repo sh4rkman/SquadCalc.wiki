@@ -103,7 +103,7 @@ server {
 
     # Proxy API requests to squadcalc.app
     location ^~ /api/ {
-        proxy_pass https://squadcalc.app;
+        proxy_pass https://squadcalc.app/api/;
         proxy_set_header X-Real-IP         $remote_addr;
         proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
         proxy_set_header X-Forwarded-Proto $scheme;
