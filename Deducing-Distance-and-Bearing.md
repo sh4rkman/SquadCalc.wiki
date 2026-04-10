@@ -11,7 +11,7 @@
 
 # Finding Distance
 
-When placing a weapon and a target on the map, squadmaps already know their (x,y) positions in meters on the map, therefore we can deduce the distance between those two points as follow :
+When placing a weapon and a target on the map, squadcalc already know their (x,y) positions in meters on the map, therefore we can deduce the distance between those two points as follow :
 
 ![image](https://github.com/user-attachments/assets/9ccd0205-a554-48ee-bd98-78d6660722ca)  
 _https://en.wikipedia.org/wiki/Euclidean_distance_ 
