@@ -42,6 +42,15 @@ Retrieve if API is live or not.
 `200` : API is alive  
 `4xx/5xx`: API is dead/forbidden
 
+If 200, the response also return the API version (which is also the game version) :
+
+```json
+{ 
+  "status": "OK",
+  "version": "10.4"
+}
+```
+
 <br>
 
 ## Weapons 🏹 
