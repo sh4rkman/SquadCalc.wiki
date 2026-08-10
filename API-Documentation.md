@@ -177,7 +177,7 @@ Retrieve all the information about a layer :
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/layers&name=LAYER_NAME`
+* **URL**: `https://squadcalc.app/api/get/layer&name=LAYER_NAME`
 * **Query Parameters**:
   * `name` (_required_): The name of the layer returned by `/api/get/layers` (case-insensitive).
 
