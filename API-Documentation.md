@@ -163,6 +163,66 @@ GET https://squadcalc.app/api/get/layers?map=AlBasrah
   }
 ]
 ```
+<br>
+
+## Layer
+
+Retrieve all the information about a layer : 
+- list of the mains, flags, capzones, protection zones, ...
+- list of every assets (repairs stations, helipads, ammoboxes)
+- list of default & available factions
+- list of vehicles for each factions
+- ...
+
+### **Request:**
+* **Method**: `GET`
+* **URL**: `https://squadcalc.app/api/get/layers&map=MAP_NAME`
+* **Query Parameters**:
+  * `name` (_required_): The name of the layer returned by `/api/get/layers` (case-insensitive).
+
+Query Parameters Example:
+```bash
+GET https://squadcalc.app/api/get/layer?name=albasrah_raas_v1
+```
+### **Response:**
+
+```json
+{
+  "assets": {
+    "deployables": [],
+    "helipads": [],
+    "vehicleSpawners": []
+  },
+  "boatsAvailable": "RAAS v1",
+  "border": [],
+  "capturePoints": [],
+  "commanderDisabled": false,
+  "gamemode": "RAAS",
+  "helicoptersAvailable": true,
+  "layerVersion": "v1",
+  "mapAssets": {
+    "protectionZones": [],
+    "spawnGroups": [],
+    "spawnPoints": []
+  }
+  "mapCameraActor": {},
+  "mapId": "AlBasrah",
+  "mapName": "Al Basrah",
+  "mapSize": "3.8x3.7 km",
+  "mapTextureCorners": [],
+  "Name": "Al Basrah RAAS v1",
+  "objectives": {},
+  "rawName": "AlBasrah_RAAS_v1",
+  "seaLevel": 0,
+  "tanksAvailable": true,
+  "team1boats": true,
+  "team1heli": true,
+  "team2boats": true,
+  "team2heli": true,
+  "teamConfigs": [],
+  "units": [],
+}
+```
 
 <br>
 
