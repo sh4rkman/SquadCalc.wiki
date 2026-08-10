@@ -8,6 +8,7 @@
   * [Weapons](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#weapons-)
   * [Targets](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#targets-)
   * [Layers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layers)
+  * [Layer](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#layer)
   * [Layer Informations](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation/#layer-information)
   * [Servers](https://github.com/sh4rkman/SquadCalc/wiki/API-Documentation#servers-%EF%B8%8F)
 
@@ -176,7 +177,7 @@ Retrieve all the information about a layer :
 
 ### **Request:**
 * **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/layers&map=MAP_NAME`
+* **URL**: `https://squadcalc.app/api/get/layers&name=LAYER_NAME`
 * **Query Parameters**:
   * `name` (_required_): The name of the layer returned by `/api/get/layers` (case-insensitive).
 
@@ -264,35 +265,6 @@ GET https://squadcalc.app/api/get/mapInfo?name=albasrah_raas_v1
   "squadCalcLink": "https://squadcalc.app/?map=AlBasrah&layer=RAASv1"
 }
 ```
-
-<br>
-
-## Servers 🖥️
-
-Retrieve the current Squad server list from [Battlemetrics.com](https://www.battlemetrics.com/)  
-
-> ⚠️ Data freshness can vary from one server to another. Servers with map voting enabled tends to be updated every few seconds while servers with a fixed map rotation are refreshed every 4-8minutes. The list only contains active servers with at least 1 player.
-
-### **Request:**
-* **Method**: `GET`
-* **URL**: `https://squadcalc.app/api/get/servers`
-
-Query Parameters Example:
-```bash
-GET https://squadcalc.app/api/get/servers
-```
-
-### **Response:**
-
-```json
-{
-  "succes": true
-  "servers": [], // servers data
-  "total": 149
-}
-```
-
-
 
 <br><br>
 # Query Parameters
